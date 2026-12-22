@@ -32,14 +32,14 @@ typography:
     lineHeight: 1.15
   headline-lg:
     fontFamily: Audiowide
-    fontSize: 32px
+    fontSize: 40px
     fontWeight: 400
     lineHeight: 1.15
   headline-md:
-    fontFamily: Inter
-    fontSize: 24px
-    fontWeight: 600
-    lineHeight: 1.25
+    fontFamily: Audiowide
+    fontSize: 28px
+    fontWeight: 400
+    lineHeight: 1.2
   headline-sm:
     fontFamily: Inter
     fontSize: 20px
@@ -56,9 +56,9 @@ typography:
     fontWeight: 400
     lineHeight: 1.5
   label-md:
-    fontFamily: Inter
+    fontFamily: Audiowide
     fontSize: 14px
-    fontWeight: 600
+    fontWeight: 400
     lineHeight: 1.4
   code:
     fontFamily: Fira Code
@@ -94,19 +94,23 @@ motion:
     duration: 150ms
     delay: 0ms
     timingFunction: ease-in
+  cursor-blink:
+    duration: 1600ms
+    delay: 0ms
+    timingFunction: steps(1, end)
 components:
   button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
+    backgroundColor: "{colors.bg}"
+    textColor: "{colors.primary}"
     typography: "{typography.label-md}"
     rounded: "{rounded.md}"
     padding: 12px
   button-primary-hover:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
+    backgroundColor: "{colors.bg}"
+    textColor: "{colors.primary}"
   button-secondary:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text}"
+    backgroundColor: "{colors.bg}"
+    textColor: "{colors.primary}"
     typography: "{typography.label-md}"
     rounded: "{rounded.md}"
     padding: 12px
@@ -133,6 +137,10 @@ components:
     backgroundColor: "{colors.primary}"
     textColor: "{colors.on-primary}"
     rounded: "{rounded.sm}"
+  badge-primary-dark:
+    backgroundColor: "{colors.dark.primary}"
+    textColor: "{colors.dark.on-primary}"
+    rounded: "{rounded.sm}"
   badge-accent:
     backgroundColor: "{colors.accent}"
     textColor: "{colors.on-primary}"
@@ -147,14 +155,14 @@ components:
     backgroundColor: "{colors.border}"
     textColor: "{colors.text}"
   button-primary-dark:
-    backgroundColor: "{colors.dark.primary}"
-    textColor: "{colors.dark.on-primary}"
+    backgroundColor: "{colors.dark.bg}"
+    textColor: "{colors.dark.primary}"
     typography: "{typography.label-md}"
     rounded: "{rounded.md}"
     padding: 12px
   button-secondary-dark:
-    backgroundColor: "{colors.dark.surface}"
-    textColor: "{colors.dark.text}"
+    backgroundColor: "{colors.dark.bg}"
+    textColor: "{colors.dark.primary}"
     typography: "{typography.label-md}"
     rounded: "{rounded.md}"
     padding: 12px
@@ -223,7 +231,7 @@ Contraste WCAG AA: texto normal ≥ 4.5:1 sobre fondo. Los pares de `@brand/BRAN
 | Aviso | `--ab-warning` | `#B05109` | `#FBBF24` |
 | Error | `--ab-error` | `#DC2626` | `#F87171` |
 
-- Texto de botón primario: claro `#FFFFFF` sobre `#2563EB`; oscuro `#070D19` sobre `#60A5FA`.
+- Los CTA son outline: texto y borde `--ab-primary` sobre el fondo. El par `--ab-on-primary` queda para badges y piezas rellenas, no para botones.
 - Error claro `#DC2626` sobre superficie `#EDF2F7` solo llega a ≥ 3:1: válido para iconos y bordes. El texto de error va sobre el fondo.
 - En CSS de producto, usa las variables `--ab-*`. No copies hex sueltos si el token existe.
 - Borra el azul de Pico `#0172ad`, el violeta `#8b5cf6` y la paleta anterior (`#3B82F6`, `#22C55E`, `#8B5CF6`).
@@ -232,9 +240,9 @@ Contraste WCAG AA: texto normal ≥ 4.5:1 sobre fondo. Los pares de `@brand/BRAN
 
 Tres familias, cada una con un trabajo:
 
-- **Audiowide** (solo 400): marca, anagrama y H1 cortos. Nunca en párrafos ni subtítulos largos.
-- **Inter** (400–700): cuerpo y UI.
-- **Fira Code** (400–700, ligaduras activas): código, editores y screencasts.
+- **Audiowide** (solo 400): marca, anagrama, h1, h2, botones/CTA y claims cortos tipo “Learn to code smarter”. Nunca en párrafos.
+- **Inter** (400–700): cuerpo, h3, h4 y UI de lectura.
+- **Fira Code** (400–700, ligaduras activas): código, editores, screencasts y el `_` de cursor.
 
 Carga local en `.woff2` autoalojadas, igual en todos los sitios. Importa `@brand/fonts/fonts.css` o `@brand/tokens.css`, que ya incluye esas caras. No uses Google Fonts ni sustituyas por `Roboto` o `Anonymous Pro`.
 
@@ -242,7 +250,9 @@ En CSS:
 
 - `@brand/fonts/fonts.css` declara `@font-face` para Audiowide 400, Inter 400–700 y Fira Code 400–700
 - `--ab-font-brand`, `--ab-font-body`, `--ab-font-code`
-- `h1` y `.ab-brand` usan Audiowide 400
+- `h1`, `h2`, `.ab-brand`, `.ab-claim` y los botones usan Audiowide 400
+- `h1` es un poco más grande: `clamp(2.15rem, 1.7rem + 1.8vw, 2.75rem)`
+- `h3` y `h4` siguen en Inter 600
 - `code`, `kbd`, `pre` y `samp` usan Fira Code con `"calt" 1, "liga" 1`
 
 ## Layout
@@ -267,7 +277,12 @@ Iconos de UI, slides y gráficos: **Lucide** (lucide.dev), trazo 2 px, `currentC
 
 ## Motion & Micro-interaction
 
-Movimiento corto y funcional. Blades usa `--pico-transition: 0.2s ease-in-out`; mantén ese ritmo. Nada en bucle y nada que se mueva solo por decoración. Respeta `prefers-reduced-motion`. Anima `transform` y `opacity`, no propiedades que fuercen layout.
+Movimiento corto y funcional. Blades usa `--pico-transition: 0.2s ease-in-out`; mantén ese ritmo. La única animación en bucle permitida es el parpadeo del cursor `_` en la web interactiva, porque es la imagen de marca. Nada más se mueve por decoración. Respeta `prefers-reduced-motion`. Anima `transform` y `opacity`, no propiedades que fuercen layout.
+
+- Los SVG oficiales de `A_` son estáticos. Úsalos tal cual en PDF, Marp, GitHub, redes, favicon, impresión y `<img src="*.svg">`. El `_` queda siempre visible.
+- El `_` de `BlinkCursor` parpadea como cursor de terminal, en `--ab-accent`, con `.ab-cursor` o `.blink-cursor`.
+- En la web, si el sitio inlina el SVG de `A_`, `tokens.css` anima solo el rectángulo `.ab-cursor`. No metas la animación dentro del archivo SVG.
+- Con `prefers-reduced-motion: reduce` y en `@media print`, el `_` queda visible y quieto.
 
 Estados hover, focus-visible, active, disabled y loading deben verse. El foco usa `--ab-primary`.
 
@@ -284,8 +299,9 @@ Estados hover, focus-visible, active, disabled y loading deben verse. El foco us
 
 Implementa con HTML semántico y Blades CSS (`@sveti/blades` 3.1.4). Importa `@brand/tokens.css` justo después de Blades. Los nombres `--pico-*` de ese archivo coinciden con Blades 3.1.4.
 
-- **Botón primario:** fondo `--ab-primary`, texto `--ab-on-primary`, radio 10 px. Un solo primario por vista.
-- **Botón secundario:** superficie y borde; el verde no sustituye al primario.
+- **CTA y `role="button"`:** outline. Fondo transparente, borde y texto `--ab-primary`, tipografía Audiowide 400, radio 10 px. Sin relleno azul.
+- **Hover:** tinte suave `--ab-primary-hover-fill`, sin relleno sólido.
+- **Toggle de tema:** también sin fondo de superficie; clase `.ab-theme-toggle`.
 - **Enlaces:** `--ab-primary`.
 - **Tarjetas:** `--ab-surface`, borde `--ab-border`, radio 16 px.
 - **Resalte / mark:** verde `--ab-accent` con moderación.
@@ -295,12 +311,13 @@ Implementa con HTML semántico y Blades CSS (`@sveti/blades` 3.1.4). Importa `@b
 
 Símbolo `A_`:
 
-- `A` de Audiowide + cursor de terminal verde. Vectores puros, sin dependencia de fuentes.
+- `A` de Audiowide + cursor de terminal verde. Vectores puros, sin dependencia de fuentes. El rectángulo del cursor lleva `class="ab-cursor"`. El archivo oficial no incluye animación.
 - `A` en tinta neutra por defecto. `A` azul solo en avatares sociales (`@brand/assets/a-mark-avatar-dark.svg`).
 - Un solo símbolo para todos los destinos; cambia solo el texto de al lado.
 - Tema: `@brand/assets/a-mark-dark.svg` en oscuro, `@brand/assets/a-mark-light.svg` en claro.
 - Favicon: `@brand/assets/favicon.svg` (cambia solo con `prefers-color-scheme`).
-- En HTML, usa `<picture>` con `prefers-color-scheme`. No recolorees el SVG a mano.
+- En HTML estático o con `<img>`, usa `<picture>` y `prefers-color-scheme`. El `_` no parpadea.
+- En la web interactiva, inlina el SVG para que `.ab-cursor` parpadee a 1.6 s. No recolorees el SVG a mano.
 
 ```html
 <picture>
@@ -312,21 +329,23 @@ Símbolo `A_`:
 
 Badges de GitHub y piezas planas: azul primario `2563EB` y verde de resalte `047E58`.
 
-Marp: usa el tema `ab` en `@brand/marp/ab.css`. Ese archivo aplica estos mismos tokens. Las slides claras son el valor por defecto; `<!-- class: invert -->` activa la paleta oscura. No inventes otra paleta para slides.
+Marp, PDF y piezas estáticas: usa el tema `ab` en `@brand/marp/ab.css` y los SVG oficiales sin parpadeo. Ese archivo aplica estos mismos tokens y deja el `_` visible y quieto. Las slides claras son el valor por defecto; `<!-- class: invert -->` activa la paleta oscura. No inventes otra paleta para slides.
 
 ## Do's and Don'ts
 
 - Do trata este repo como la única fuente: copia o importa `brand/`, no reescribas tokens en cada sitio.
 - Do usa `--ab-*` en producto y `--pico-*` solo como puente hacia Blades.
 - Do mantén WCAG AA y el texto de error sobre el fondo, no sobre la superficie clara.
-- Do usa Audiowide solo en marca y H1 cortos.
+- Do usa Audiowide en marca, h1, h2, CTA y claims cortos.
 - Do usa Lucide a 2 px y `currentColor`.
 - Don't introduzcas colores fuera de la paleta si un token ya resuelve el problema.
 - Don't uses violeta, el azul de Pico `#0172ad` ni la paleta anterior.
 - Don't pongas Audiowide en párrafos, ni Roboto, ni Anonymous Pro.
+- Don't uses botones con fondo azul relleno.
 - Don't redibujes `A_`, ni uses la `A` azul fuera de avatares sociales.
 - Don't sobrecargues una vista con documentación interna de marca.
-- Don't animes por decoración ni ignores `prefers-reduced-motion`.
+- Don't animes por decoración ni ignores `prefers-reduced-motion`. El parpadeo del `_` es la excepción de marca, y solo en la web interactiva.
+- Don't metas animación en los SVG oficiales ni uses un fotograma a medias del parpadeo en PDF, Marp, redes o impresión.
 
 ## Agent protocol
 

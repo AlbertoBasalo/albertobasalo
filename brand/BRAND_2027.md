@@ -6,12 +6,13 @@ Decisiones cerradas. Este repo es la fuente única: el resto de sitios copia o i
 
 | Uso | Fuente |
 |---|---|
-| Marca, anagrama y H1 cortos | **Audiowide** (solo 400) |
-| Cuerpo y UI | **Inter** (400–700) |
+| Marca, anagrama, h1, h2, CTA y claims cortos | **Audiowide** (solo 400) |
+| Cuerpo, h3, h4 y UI de lectura | **Inter** (400–700) |
 | Código, editores, screencasts | **Fira Code** (400–700, ligaduras activas) |
 
 - Carga local (`.woff2` autoalojadas) e igual en todos los sitios. Las caras viven en `fonts/` y se declaran en `fonts/fonts.css`.
-- Eliminar `Roboto` y `Anonymous Pro`. Audiowide nunca en párrafos ni subtítulos largos.
+- Eliminar `Roboto` y `Anonymous Pro`. Audiowide nunca en párrafos. h1 un poco más grande.
+- CTA y `role="button"`: outline, sin fondo azul relleno. Hover: tinte suave del primario.
 
 ## Paleta · Atlántico Eléctrico
 
@@ -31,12 +32,14 @@ Contraste WCAG calculado: sobre fondo / sobre superficie.
 | Aviso / anuncio | `--ab-warning` | `#FBBF24` | 11.64:1 / 10.69:1 | `#B05109` | 4.98:1 / 4.63:1 |
 | Error | `--ab-error` | `#F87171` | 7.03:1 / 6.45:1 | `#DC2626` | 4.62:1 / 4.29:1 |
 
-Texto de botón primario: oscuro `#070D19` sobre `#60A5FA` = 7.64:1 · claro `#FFFFFF` sobre `#2563EB` = 5.17:1.
+Los CTA son outline: texto `--ab-primary` sobre el fondo. `--ab-on-primary` queda para badges. Contraste de botón relleno, si se usa en una pieza plana: oscuro `#070D19` sobre `#60A5FA` = 7.64:1 · claro `#FFFFFF` sobre `#2563EB` = 5.17:1.
 Todo supera WCAG AA (≥ 4.5:1) sobre el fondo. Única excepción sobre superficie: error claro #DC2626 sobre #EDF2F7 (≥ 3:1, válido para iconos y bordes; en texto de error usar el fondo).
 
 ## Símbolo único: `A_`
 
-- `A` de Audiowide + cursor de terminal verde con esquinas redondeadas (y de paso, casi una L de ALberto).
+- `A` de Audiowide + cursor de terminal verde con esquinas redondeadas (y de paso, casi una L de ALberto). No redibujar el path.
+- Los archivos oficiales son estáticos: el `_` queda siempre visible. Úsalos en PDF, Marp, GitHub, redes, favicon, impresión y cualquier `<img src="*.svg">`.
+- El parpadeo es solo interactivo: `BlinkCursor` y el `A_` inlined en HTML, vía `tokens.css`. En impresión y `prefers-reduced-motion` el `_` queda visible y quieto.
 - `A` en tinta neutra por defecto. `A` azul solo en avatares sociales.
 - Un solo símbolo para albertobasalo.dev, aicode.academy, aiddbot.com, GitHub, Marp, X y LinkedIn; cambia solo el texto de al lado.
 - Archivos: `a-mark-dark.svg`, `a-mark-light.svg`, `a-mark-avatar-dark.svg`, `favicon.svg` (cambia solo con `prefers-color-scheme`). Vectores puros, sin dependencia de fuentes.

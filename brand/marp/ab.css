@@ -53,14 +53,19 @@
 }
 
 h1,
-.ab-brand {
+h2,
+.ab-brand,
+.ab-claim {
   font-family: var(--ab-font-brand);
   font-weight: 400;
   color: var(--ab-text);
   line-height: 1.15;
 }
 
-h2,
+h1 {
+  font-size: 1.7em;
+}
+
 h3,
 h4,
 h5,
@@ -178,6 +183,13 @@ table tr:nth-child(even) {
 
 .ab-accent {
   color: var(--ab-accent);
+}
+
+/* Slides y PDF: el `_` queda visible y quieto. */
+.ab-cursor,
+.blink-cursor {
+  animation: none;
+  opacity: 1;
 }
 
 .ab-warning {

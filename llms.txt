@@ -18,6 +18,7 @@ Reglas de uso:
 - Copia o importa `brand/`. No reescribas tokens, paleta ni logo en cada sitio.
 - Si `DESIGN.md` y `brand/tokens.css` discrepan, gana `tokens.css`. Avisa y no inventes un tercer valor.
 - Tipografía: Audiowide, Inter y Fira Code, autoalojadas en `brand/fonts/`. Importa `brand/fonts/fonts.css` o `brand/tokens.css`. No uses Google Fonts, Roboto ni Anonymous Pro.
+- CTA outline, sin fondo azul. Los SVG oficiales de `A_` son estáticos (PDF, Marp, GitHub, redes). El `_` parpadea solo en la web interactiva; respeta `prefers-reduced-motion`.
 - El perfil de GitHub aplica el símbolo `A_` y los badges; no vuelques ahí la documentación interna.
 
 ## Design system
@@ -29,10 +30,10 @@ Reglas de uso:
 
 ## Assets
 
-- [brand/assets/a-mark-light.svg](brand/assets/a-mark-light.svg): símbolo `A_` para tema claro.
-- [brand/assets/a-mark-dark.svg](brand/assets/a-mark-dark.svg): símbolo `A_` para tema oscuro.
-- [brand/assets/a-mark-avatar-dark.svg](brand/assets/a-mark-avatar-dark.svg): avatar social; `A` azul solo en este uso.
-- [brand/assets/favicon.svg](brand/assets/favicon.svg): favicon que cambia con `prefers-color-scheme`.
+- [brand/assets/a-mark-light.svg](brand/assets/a-mark-light.svg): símbolo `A_` estático para tema claro. El rectángulo del cursor lleva `class="ab-cursor"`.
+- [brand/assets/a-mark-dark.svg](brand/assets/a-mark-dark.svg): símbolo `A_` estático para tema oscuro. El rectángulo del cursor lleva `class="ab-cursor"`.
+- [brand/assets/a-mark-avatar-dark.svg](brand/assets/a-mark-avatar-dark.svg): avatar social estático; `A` azul solo en este uso.
+- [brand/assets/favicon.svg](brand/assets/favicon.svg): favicon estático que cambia con `prefers-color-scheme`.
 - [brand/marp/ab.css](brand/marp/ab.css): tema Marp `ab`. Slides claras por defecto; `<!-- class: invert -->` activa la paleta oscura. Usa las fuentes de `brand/fonts/`.
 
 ## Profile
