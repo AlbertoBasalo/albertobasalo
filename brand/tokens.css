@@ -1,5 +1,7 @@
 /* Identidad visual 2027 · Atlántico Eléctrico · importar después de @sveti/blades */
 
+@import "./fonts/fonts.css";
+
 :root {
   --ab-font-brand: "Audiowide", system-ui, sans-serif;
   --ab-font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -65,7 +67,9 @@
 }
 
 /* Mapeo a Blades (--pico-*) */
-:root, [data-theme="light"], [data-theme="dark"] {
+:root,
+[data-theme="light"],
+[data-theme="dark"] {
   --pico-font-family: var(--ab-font-body);
   --pico-font-family-sans-serif: var(--ab-font-body);
   --pico-font-family-monospace: var(--ab-font-code);
@@ -98,8 +102,28 @@
   --pico-form-element-valid-border-color: var(--ab-accent);
 }
 
-h1, .ab-brand { font-family: var(--ab-font-brand); font-weight: 400; }
-code, kbd, pre, samp { font-family: var(--ab-font-code); font-feature-settings: "calt" 1, "liga" 1; }
-.ab-accent { color: var(--ab-accent); }
-.ab-warning { color: var(--ab-warning); }
-.ab-error { color: var(--ab-error); }
+h1,
+.ab-brand {
+  font-family: var(--ab-font-brand);
+  font-weight: 400;
+}
+
+code,
+kbd,
+pre,
+samp {
+  font-family: var(--ab-font-code);
+  font-feature-settings: "calt" 1, "liga" 1;
+}
+
+.ab-accent {
+  color: var(--ab-accent);
+}
+
+.ab-warning {
+  color: var(--ab-warning);
+}
+
+.ab-error {
+  color: var(--ab-error);
+}

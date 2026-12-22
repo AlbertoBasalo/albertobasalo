@@ -236,10 +236,11 @@ Tres familias, cada una con un trabajo:
 - **Inter** (400–700): cuerpo y UI.
 - **Fira Code** (400–700, ligaduras activas): código, editores y screencasts.
 
-Carga local en `.woff2` autoalojadas, igual en todos los sitios. Cuando `brand/fonts/` aún no esté en este repo, no sustituyas por `Roboto` ni `Anonymous Pro`. Espera las fuentes oficiales o deja el stack de sistema declarado en `@brand/tokens.css`.
+Carga local en `.woff2` autoalojadas, igual en todos los sitios. Importa `@brand/fonts/fonts.css` o `@brand/tokens.css`, que ya incluye esas caras. No uses Google Fonts ni sustituyas por `Roboto` o `Anonymous Pro`.
 
 En CSS:
 
+- `@brand/fonts/fonts.css` declara `@font-face` para Audiowide 400, Inter 400–700 y Fira Code 400–700
 - `--ab-font-brand`, `--ab-font-body`, `--ab-font-code`
 - `h1` y `.ab-brand` usan Audiowide 400
 - `code`, `kbd`, `pre` y `samp` usan Fira Code con `"calt" 1, "liga" 1`

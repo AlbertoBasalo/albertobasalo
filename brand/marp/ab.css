@@ -6,7 +6,7 @@
  */
 
 @import 'default';
-@import url("https://fonts.googleapis.com/css2?family=Audiowide&family=Fira+Code:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
+@import '../fonts/fonts.css';
 
 :root {
   width: 21cm;
@@ -176,6 +176,14 @@ table tr:nth-child(even) {
   background-color: var(--ab-surface);
 }
 
-.ab-accent { color: var(--ab-accent); }
-.ab-warning { color: var(--ab-warning); }
-.ab-error { color: var(--ab-error); }
+.ab-accent {
+  color: var(--ab-accent);
+}
+
+.ab-warning {
+  color: var(--ab-warning);
+}
+
+.ab-error {
+  color: var(--ab-error);
+}

@@ -10,7 +10,7 @@ Decisiones cerradas. Este repo es la fuente única: el resto de sitios copia o i
 | Cuerpo y UI | **Inter** (400–700) |
 | Código, editores, screencasts | **Fira Code** (400–700, ligaduras activas) |
 
-- Carga local (`.woff2` autoalojadas) e igual en todos los sitios.
+- Carga local (`.woff2` autoalojadas) e igual en todos los sitios. Las caras viven en `fonts/` y se declaran en `fonts/fonts.css`.
 - Eliminar `Roboto` y `Anonymous Pro`. Audiowide nunca en párrafos ni subtítulos largos.
 
 ## Paleta · Atlántico Eléctrico
@@ -56,7 +56,7 @@ DESIGN.md       guía estándar para agentes
 brand/
   BRAND_2027.md
   tokens.css
-  fonts/        audiowide, inter, fira-code (.woff2)
+  fonts/        fonts.css + audiowide, inter, fira-code (.woff2)
   assets/       a-mark-*.svg, favicon.svg
   marp/ab.css   tema Marp "ab" con estos tokens
 README.md       perfil de GitHub
@@ -66,7 +66,7 @@ Cada sitio copia o importa `brand/`; los cambios se hacen solo aquí.
 
 ## Siguientes pasos en Grok Build
 
-1. Crear `brand/` con estos archivos y las `.woff2`.
+1. `brand/` con tokens, SVG, Marp y fuentes `.woff2` autoalojadas.
 2. Tema Marp `ab`: `@brand/marp/ab.css`.
 3. Migrar cada sitio a Blades + `tokens.css` + `favicon.svg`.
 4. Exportar PNG 400×400 del avatar para X, LinkedIn y GitHub.

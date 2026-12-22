@@ -86,6 +86,7 @@ Metodología para usar IA durante todo el ciclo de desarrollo sin perder control
 
 | | |
 | --- | --- |
+| [**AlbertoBasalo**](https://github.com/AlbertoBasalo) | Public GitHub profile and repositories |
 | [**AlbertoBasaloAcademy**](https://github.com/AlbertoBasaloAcademy) | Training materials and course exercises |
 | [**AlbertoBasaloLabs**](https://github.com/AlbertoBasaloLabs) | Experiments and prototypes |
 
@@ -99,5 +100,5 @@ Metodología para usar IA durante todo el ciclo de desarrollo sin perder control
 | [**dotfiles**](https://github.com/AlbertoBasalo/dotfiles) | VS Code settings, extensions and tool configurations |
 
 <p align="center">
-  <sub>© Alberto Basalo · <a href="https://albertobasalo.dev/">albertobasalo.dev</a></sub>
+  <sub>© Alberto Basalo · <a href="https://albertobasalo.dev/">albertobasalo.dev</a> · <a href="https://github.com/AlbertoBasalo">GitHub</a></sub>
 </p>

@@ -10,22 +10,22 @@ Orden de lectura para un agente:
 
 1. Este archivo, para orientarte.
 2. `DESIGN.md`, la guía normativa de diseño.
-3. `brand/BRAND_2027.md` y `brand/tokens.css`, las decisiones cerradas y el CSS de runtime.
+3. `brand/BRAND_2027.md`, `brand/tokens.css` y `brand/fonts/fonts.css`, las decisiones cerradas, el CSS de runtime y las fuentes locales.
 4. Los SVG de `brand/assets/` y el tema `brand/marp/ab.css` según la pieza que vayas a crear.
 
 Reglas de uso:
 
 - Copia o importa `brand/`. No reescribas tokens, paleta ni logo en cada sitio.
 - Si `DESIGN.md` y `brand/tokens.css` discrepan, gana `tokens.css`. Avisa y no inventes un tercer valor.
-- Tipografía objetivo: Audiowide, Inter y Fira Code, autoalojadas en `brand/fonts/*.woff2`. Esa carpeta aún no está en el repo. Mientras falte, usa los stacks de `brand/tokens.css`. No sustituyas por Roboto ni Anonymous Pro.
-- `brand/marp/ab.css` carga hoy las fuentes desde Google Fonts como apaño temporal. No lo tomes como origen estable.
+- Tipografía: Audiowide, Inter y Fira Code, autoalojadas en `brand/fonts/`. Importa `brand/fonts/fonts.css` o `brand/tokens.css`. No uses Google Fonts, Roboto ni Anonymous Pro.
 - El perfil de GitHub aplica el símbolo `A_` y los badges; no vuelques ahí la documentación interna.
 
 ## Design system
 
 - [DESIGN.md](DESIGN.md): tokens YAML y reglas de aplicación para agentes. Empieza aquí.
 - [brand/BRAND_2027.md](brand/BRAND_2027.md): decisiones cerradas de identidad 2027.
-- [brand/tokens.css](brand/tokens.css): variables `--ab-*` y mapeo a `--pico-*` para Blades CSS 3.1.4.
+- [brand/tokens.css](brand/tokens.css): variables `--ab-*` y mapeo a `--pico-*` para Blades CSS 3.1.4. Importa las fuentes locales.
+- [brand/fonts/fonts.css](brand/fonts/fonts.css): `@font-face` de Audiowide, Inter y Fira Code.
 
 ## Assets
 
@@ -33,7 +33,7 @@ Reglas de uso:
 - [brand/assets/a-mark-dark.svg](brand/assets/a-mark-dark.svg): símbolo `A_` para tema oscuro.
 - [brand/assets/a-mark-avatar-dark.svg](brand/assets/a-mark-avatar-dark.svg): avatar social; `A` azul solo en este uso.
 - [brand/assets/favicon.svg](brand/assets/favicon.svg): favicon que cambia con `prefers-color-scheme`.
-- [brand/marp/ab.css](brand/marp/ab.css): tema Marp `ab`. Slides claras por defecto; `<!-- class: invert -->` activa la paleta oscura.
+- [brand/marp/ab.css](brand/marp/ab.css): tema Marp `ab`. Slides claras por defecto; `<!-- class: invert -->` activa la paleta oscura. Usa las fuentes de `brand/fonts/`.
 
 ## Profile
 
