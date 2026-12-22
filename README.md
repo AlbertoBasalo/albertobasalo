@@ -1,9 +1,21 @@
-![A\_ Alberto Basalo](brand/assets/a-mark-light.svg)
-
-# Alberto Basalo
-
-**Consultoría y formación para crear software profesional con IA.**  
-*// AI code quality*
+<table width="100%">
+  <tr>
+    <td width="33%" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="brand/assets/a-mark-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="brand/assets/a-mark-light.svg">
+        <img src="brand/assets/a-mark-light.svg" alt="A_ Alberto Basalo" width="80" height="80">
+      </picture>
+    </td>
+    <td width="67%" valign="middle">
+      <h1>Alberto Basalo</h1>
+      <p>
+        <strong>Consultoría y formación para crear software profesional con IA.</strong><br>
+        <em>// AI code quality</em>
+      </p>
+    </td>
+  </tr>
+</table>
 
 [![Website](https://img.shields.io/badge/Website-albertobasalo.dev-2563EB?style=flat-square&logo=google-chrome&logoColor=white)![LinkedIn](https://img.shields.io/badge/LinkedIn-Contacto-2563EB?style=flat-square&logo=linkedin&logoColor=white)![Twitter](https://img.shields.io/twitter/follow/albertobasalo?style=flat-square&logo=x&logoColor=white&color=047E58)![YouTube](https://img.shields.io/badge/YouTube-@albertobasalo-047E58?style=flat-square&logo=youtube&logoColor=white)](https://albertobasalo.dev/)
 
