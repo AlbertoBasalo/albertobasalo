@@ -6,14 +6,15 @@
  */
 
 @import 'default';
-@import '../fonts/fonts.css';
+/* Marp resuelve las rutas; usa las adecuadas. */
+@import '../brand/fonts/fonts.css';
 
 :root {
   width: 21cm;
   height: 29.7cm;
   font-family: var(--ab-font-body);
   font-size: 22px;
-  padding: 48px 40px 56px;
+  padding: 48px 48px 56px;
 
   --ab-font-brand: "Audiowide", system-ui, sans-serif;
   --ab-font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -199,3 +200,30 @@ table tr:nth-child(even) {
 .ab-error {
   color: var(--ab-error);
 }
+footer {
+  left: 48px;
+  right: 48px;
+  padding-left: 32px;
+  background: url(../brand/assets/a-mark-light.svg) no-repeat left 6px / 24px 24px;
+}
+
+section.invert footer {
+  background-image: url(../brand/assets/a-mark-dark.svg);
+}
+
+/* Fichas A4 */
+:root {
+  font-size: 16px;
+  line-height: 1.32;
+  justify-content: flex-start;
+}
+
+section :is(h1, h2, h3, h4, p, ul, ol, blockquote, table) {
+  margin-block: 0.45em;
+}
+
+section li, section li + li {
+  margin-block: 0.15em;
+}
+
+
