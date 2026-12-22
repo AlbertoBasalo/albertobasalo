@@ -1,28 +1,13 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="brand/assets/a-mark-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="brand/assets/a-mark-light.svg">
-    <img src="brand/assets/a-mark-light.svg" alt="A_ Alberto Basalo" width="80" height="80">
-  </picture>
-</p>
+![A\_ Alberto Basalo](brand/assets/a-mark-light.svg)
 
-<h1 align="center">Alberto Basalo</h1>
+# Alberto Basalo
 
-<p align="center">
-  <strong>Consultoría y formación para crear software profesional con IA.</strong><br>
-  <em>// AI code quality</em>
-</p>
+**Consultoría y formación para crear software profesional con IA.**  
+*// AI code quality*
 
-<p align="center">
-  <a href="https://albertobasalo.dev/" target="_blank"><img src="https://img.shields.io/badge/Website-albertobasalo.dev-2563EB?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/albertobasalo/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Contacto-2563EB?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/albertobasalo" target="_blank"><img src="https://img.shields.io/twitter/follow/albertobasalo?style=flat-square&logo=x&logoColor=white&color=047E58" alt="Twitter" /></a>
-  <a href="https://www.youtube.com/@albertobasalo" target="_blank"><img src="https://img.shields.io/badge/YouTube-@albertobasalo-047E58?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
-</p>
+[![Website](https://img.shields.io/badge/Website-albertobasalo.dev-2563EB?style=flat-square&logo=google-chrome&logoColor=white)![LinkedIn](https://img.shields.io/badge/LinkedIn-Contacto-2563EB?style=flat-square&logo=linkedin&logoColor=white)![Twitter](https://img.shields.io/twitter/follow/albertobasalo?style=flat-square&logo=x&logoColor=white&color=047E58)![YouTube](https://img.shields.io/badge/YouTube-@albertobasalo-047E58?style=flat-square&logo=youtube&logoColor=white)](https://albertobasalo.dev/)
 
-<p align="center">
-  Autor de <a href="https://github.com/AIDDbot/AIDDbot" target="_blank"><strong>AIDDbot</strong></a> — tu asistente de programación con IA
-</p>
+Autor de **[AIDDbot](https://github.com/AIDDbot/AIDDbot)** — tu asistente de programación con IA
 
 ---
 
@@ -61,20 +46,20 @@ Metodología para usar IA durante todo el ciclo de desarrollo sin perder control
 
 ## // Tecnologías
 
-| | |
-| --- | --- |
-| **AI Powered IDEs** | Antigravity, Cursor, IntelliJ, VS Code |
-| **AI Dev Agents** | Claude Code, Codex, Copilot, OpenCode |
+|                     |                                             |
+| ------------------- | ------------------------------------------- |
+| **AI Powered IDEs** | Antigravity, Cursor/Grok, VS Code, Zed      |
+| **AI Dev Agents**   | Claude Code, Codex, Copilot, OpenCode, Grok |
 
 ---
 
 ## // Formación
 
-| Curso | Plataforma |
-| --- | --- |
-| **Programación Inteligente** |  [Udemy](https://www.udemy.com/course/programacion-inteligente-desarrollo-profesional-con-ia/?referralCode=C007FD1664EEB37226B8) · [TrainingIT](https://www.trainingit.es/producto/programacion-inteligente-ia/) |
-| **Spec-Driven Development Inteligente** | [Udemy](https://www.udemy.com/course/spec-driven-development-inteligente/?referralCode=D67B0EB2BD294D29A5B7) |
-| **Ingeniería Inteligente** | [_Próximamente_](https://aicode.academy/cursos/ingenieria_inteligente/) |
+| Curso                                   | Plataforma                                                                                                                                                                                                      |
+| --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Programación Inteligente**            | [Udemy](https://www.udemy.com/course/programacion-inteligente-desarrollo-profesional-con-ia/?referralCode=C007FD1664EEB37226B8) · [TrainingIT](https://www.trainingit.es/producto/programacion-inteligente-ia/) |
+| **Spec-Driven Development Inteligente** | [Udemy](https://www.udemy.com/course/spec-driven-development-inteligente/?referralCode=D67B0EB2BD294D29A5B7)                                                                                                    |
+| **Ingeniería Inteligente**              | _[Próximamente](https://aicode.academy/cursos/ingenieria_inteligente/)_                                                                                                                                         |
 
 ---
 
@@ -84,23 +69,23 @@ Metodología para usar IA durante todo el ciclo de desarrollo sin perder control
 
 ### Organizations
 
-| | |
-| --- | --- |
-| [**AlbertoBasalo**](https://github.com/AlbertoBasalo) | Public GitHub profile and repositories |
-| [**AlbertoBasaloAcademy**](https://github.com/AlbertoBasaloAcademy) | Training materials and course exercises |
-| [**AlbertoBasaloLabs**](https://github.com/AlbertoBasaloLabs) | Experiments and prototypes |
+|                                                                     |                                         |
+| ------------------------------------------------------------------- | --------------------------------------- |
+| **[AlbertoBasalo](https://github.com/AlbertoBasalo)**               | Public GitHub profile and repositories  |
+| **[AlbertoBasaloAcademy](https://github.com/AlbertoBasaloAcademy)** | Training materials and course exercises |
+| **[AlbertoBasaloLabs](https://github.com/AlbertoBasaloLabs)**       | Experiments and prototypes              |
 
 ### Featured projects
 
-| | |
-| --- | --- |
-| [**AIDDbot**](https://github.com/AIDDbot/AIDDbot) | AI programming assistant for AI-Driven Development |
-| [**APIbun**](https://github.com/AlbertoBasalo/api_bun) | A fast JSON server for devs |
-| [**AstroBookings**](https://github.com/astrobookings) | Full-stack boot camp exercise |
-| [**dotfiles**](https://github.com/AlbertoBasalo/dotfiles) | VS Code settings, extensions and tool configurations |
+|                                                           |                                                      |
+| --------------------------------------------------------- | ---------------------------------------------------- |
+| **[AIDDbot](https://github.com/AIDDbot/AIDDbot)**         | AI programming assistant for AI-Driven Development   |
+| **[APIbun](https://github.com/AlbertoBasalo/api_bun)**    | A fast JSON server for devs                          |
+| **[AstroBeat](https://github.com/astro-beat)**            | Para tocar el piano con ficheros MIDI                |
+| **[AstroBoard](https://github.com/astro-board)**          | Creación de contenido en video                       |
+| **[AstroBookings](https://github.com/astrobookings)**     | Full-stack boot camp exercise                        |
+| **[dotfiles](https://github.com/AlbertoBasalo/dotfiles)** | VS Code settings, extensions and tool configurations |
 
 Imagen de marca para agentes: https://github.com/AlbertoBasalo/albertobasalo/blob/master/llms.txt
 
-<p align="center">
-  <sub>© Alberto Basalo · <a href="https://albertobasalo.dev/">albertobasalo.dev</a> · <a href="https://github.com/AlbertoBasalo">GitHub</a></sub> · <a href="https://github.com/AlbertoBasalo/albertobasalo/tree/master">Este repo</a></sub>
-</p>
+© Alberto Basalo · [albertobasalo.dev](https://albertobasalo.dev/) · [GitHub](https://github.com/AlbertoBasalo) · [Este repo](https://github.com/AlbertoBasalo/albertobasalo/tree/master)
