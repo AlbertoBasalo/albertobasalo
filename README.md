@@ -102,5 +102,5 @@ Metodología para usar IA durante todo el ciclo de desarrollo sin perder control
 Imagen de marca para agentes: https://github.com/AlbertoBasalo/albertobasalo/blob/master/llms.txt
 
 <p align="center">
-  <sub>© Alberto Basalo · <a href="https://albertobasalo.dev/">albertobasalo.dev</a> · <a href="https://github.com/AlbertoBasalo">GitHub</a></sub> · <a href="[https://github.com/AlbertoBasalo](https://github.com/AlbertoBasalo/albertobasalo/tree/master)">Este repo</a></sub>
+  <sub>© Alberto Basalo · <a href="https://albertobasalo.dev/">albertobasalo.dev</a> · <a href="https://github.com/AlbertoBasalo">GitHub</a></sub> · <a href="https://github.com/AlbertoBasalo/albertobasalo/tree/master">Este repo</a></sub>
 </p>
