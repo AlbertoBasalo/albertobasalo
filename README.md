@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/assets/a-mark-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="brand/assets/a-mark-light.svg">
+    <img src="brand/assets/a-mark-light.svg" alt="A_ Alberto Basalo" width="80" height="80">
+  </picture>
+</p>
+
 <h1 align="center">Alberto Basalo</h1>
 
 <p align="center">
@@ -6,10 +14,10 @@
 </p>
 
 <p align="center">
-  <a href="https://albertobasalo.dev/" target="_blank"><img src="https://img.shields.io/badge/Website-albertobasalo.dev-2563eb?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/albertobasalo/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Contacto-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/albertobasalo" target="_blank"><img src="https://img.shields.io/twitter/follow/albertobasalo?style=flat-square&logo=x&logoColor=white" alt="Twitter" /></a>
-  <a href="https://www.youtube.com/@albertobasalo" target="_blank"><img src="https://img.shields.io/badge/YouTube-@albertobasalo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://albertobasalo.dev/" target="_blank"><img src="https://img.shields.io/badge/Website-albertobasalo.dev-2563EB?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/albertobasalo/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Contacto-2563EB?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/albertobasalo" target="_blank"><img src="https://img.shields.io/twitter/follow/albertobasalo?style=flat-square&logo=x&logoColor=white&color=047E58" alt="Twitter" /></a>
+  <a href="https://www.youtube.com/@albertobasalo" target="_blank"><img src="https://img.shields.io/badge/YouTube-@albertobasalo-047E58?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
 
 <p align="center">
