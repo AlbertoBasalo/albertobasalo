@@ -1,44 +1,47 @@
 # Alberto Basalo · identidad visual 2027
 
-> Fuente única de verdad de la marca de Alberto Basalo. Los sitios albertobasalo.dev, aicode.academy y aiddbot.com, las slides de Marp y los gráficos de redes copian o importan desde este repositorio. Los cambios de identidad se hacen solo aquí.
+> Fuente única de verdad de la marca de Alberto Basalo. Los sitios albertobasalo.dev, aicode.academy y aiddbot.com, las slides de Marp y los gráficos de redes se vinculan al contenido publicado en este repositorio. Los cambios de identidad se hacen solo aquí.
 
-Base URL: https://raw.githubusercontent.com/AlbertoBasalo/albertobasalo/master/
+Fuente: https://github.com/AlbertoBasalo/albertobasalo
+Docs: https://raw.githubusercontent.com/AlbertoBasalo/albertobasalo/master/
+Runtime: https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/
 
 Este repo no es una web de producto. `README.md` es el perfil público de GitHub. La documentación de marca vive en los archivos enlazados abajo.
 
 Orden de lectura para un agente:
 
 1. Este archivo, para orientarte.
-2. `DESIGN.md`, la guía normativa de diseño.
-3. `brand/BRAND_2027.md`, `brand/tokens.css` y `brand/fonts/fonts.css`, las decisiones cerradas, el CSS de runtime y las fuentes locales.
+2. `DESIGN.md`, la guía de diseño.
+3. `brand/BRAND_2027.md`, `brand/tokens.css` y `brand/fonts/fonts.css`, las decisiones cerradas, el CSS de runtime y las fuentes.
 4. Los SVG de `brand/assets/` y el tema `brand/marp/ab.css` según la pieza que vayas a crear.
 
 Reglas de uso:
 
-- Copia o importa `brand/`. No reescribas tokens, paleta ni logo en cada sitio.
+- Vincula a las URLs de runtime de este repo. No reescribas tokens, paleta ni logo en cada sitio. GitHub raw sirve el CSS como `text/plain`; para `<link rel="stylesheet">` usa la URL de runtime.
 - Si `DESIGN.md` y `brand/tokens.css` discrepan, gana `tokens.css`. Avisa y no inventes un tercer valor.
-- Tipografía: Audiowide, Inter y Fira Code, autoalojadas en `brand/fonts/`. Importa `brand/fonts/fonts.css` o `brand/tokens.css`. No uses Google Fonts, Roboto ni Anonymous Pro.
+- Tipografía: Audiowide, Inter y Fira Code en `brand/fonts/`. Carga `brand/fonts/fonts.css` o `brand/tokens.css`. No uses Google Fonts, Roboto ni Anonymous Pro.
 - CTA outline, sin fondo azul. Los SVG oficiales de `A_` son estáticos (PDF, Marp, GitHub, redes). El `_` parpadea solo en la web interactiva; respeta `prefers-reduced-motion`.
 - El perfil de GitHub aplica el símbolo `A_` y los badges; no vuelques ahí la documentación interna.
+- El propio `README.md` de este repo usa rutas relativas, porque vive junto a `brand/`.
 
 ## Design system
 
-- [DESIGN.md](DESIGN.md): tokens YAML y reglas de aplicación para agentes. Empieza aquí.
-- [brand/BRAND_2027.md](brand/BRAND_2027.md): decisiones cerradas de identidad 2027.
-- [brand/tokens.css](brand/tokens.css): variables `--ab-*` y mapeo a `--pico-*` para Blades CSS 3.1.4. Importa las fuentes locales.
-- [brand/fonts/fonts.css](brand/fonts/fonts.css): `@font-face` de Audiowide, Inter y Fira Code.
+- [DESIGN.md](https://raw.githubusercontent.com/AlbertoBasalo/albertobasalo/master/DESIGN.md): guía de aplicación para agentes. Empieza aquí.
+- [brand/BRAND_2027.md](https://raw.githubusercontent.com/AlbertoBasalo/albertobasalo/master/brand/BRAND_2027.md): decisiones cerradas de identidad 2027.
+- [brand/tokens.css](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/tokens.css): variables `--ab-*` y mapeo a `--pico-*` para Blades CSS 3.1.4. Importa las fuentes.
+- [brand/fonts/fonts.css](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/fonts/fonts.css): `@font-face` de Audiowide, Inter y Fira Code.
 
 ## Assets
 
-- [brand/assets/a-mark-light.svg](brand/assets/a-mark-light.svg): símbolo `A_` estático para tema claro. El rectángulo del cursor lleva `class="ab-cursor"`.
-- [brand/assets/a-mark-dark.svg](brand/assets/a-mark-dark.svg): símbolo `A_` estático para tema oscuro. El rectángulo del cursor lleva `class="ab-cursor"`.
-- [brand/assets/a-mark-avatar-dark.svg](brand/assets/a-mark-avatar-dark.svg): avatar social estático; `A` azul solo en este uso.
-- [brand/assets/favicon.svg](brand/assets/favicon.svg): favicon estático que cambia con `prefers-color-scheme`.
-- [brand/marp/ab.css](brand/marp/ab.css): tema Marp `ab`. Slides claras por defecto; `<!-- class: invert -->` activa la paleta oscura. Usa las fuentes de `brand/fonts/`.
+- [brand/assets/a-mark-light.svg](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/a-mark-light.svg): símbolo `A_` estático para tema claro. El rectángulo del cursor lleva `class="ab-cursor"`.
+- [brand/assets/a-mark-dark.svg](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/a-mark-dark.svg): símbolo `A_` estático para tema oscuro. El rectángulo del cursor lleva `class="ab-cursor"`.
+- [brand/assets/a-mark-avatar-dark.svg](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/a-mark-avatar-dark.svg): avatar social estático; `A` azul solo en este uso.
+- [brand/assets/favicon.svg](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/favicon.svg): favicon estático que cambia con `prefers-color-scheme`.
+- [brand/marp/ab.css](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/marp/ab.css): tema Marp `ab`. Slides claras por defecto; `<!-- class: invert -->` activa la paleta oscura. Usa las fuentes de `brand/fonts/`.
 
 ## Profile
 
-- [README.md](README.md): perfil de GitHub. Contenido humano, no guía de implementación.
+- [README.md](https://github.com/AlbertoBasalo/albertobasalo/blob/master/README.md): perfil de GitHub. Contenido humano, no guía de implementación.
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # Identidad visual 2027 · Alberto Basalo
 
-Decisiones cerradas. Este repo es la fuente única: el resto de sitios copia o importa desde aquí.
+Decisiones cerradas. Este repo es la fuente única: el resto de sitios se vincula al contenido publicado en GitHub.
 
 ## Tipografía
 
@@ -10,7 +10,7 @@ Decisiones cerradas. Este repo es la fuente única: el resto de sitios copia o i
 | Cuerpo, h3, h4 y UI de lectura | **Inter** (400–700) |
 | Código, editores, screencasts | **Fira Code** (400–700, ligaduras activas) |
 
-- Carga local (`.woff2` autoalojadas) e igual en todos los sitios. Las caras viven en `fonts/` y se declaran en `fonts/fonts.css`.
+- Las `.woff2` viven en `fonts/` y se declaran en `fonts/fonts.css`. Los sitios las cargan desde las URLs de GitHub de este repo.
 - Eliminar `Roboto` y `Anonymous Pro`. Audiowide nunca en párrafos. h1 un poco más grande.
 - CTA y `role="button"`: outline, sin fondo azul relleno. Hover: tinte suave del primario.
 
@@ -55,7 +55,7 @@ Todo supera WCAG AA (≥ 4.5:1) sobre el fondo. Única excepción sobre superfic
 
 ```
 llms.txt        mapa de entrada para agentes
-DESIGN.md       guía estándar para agentes
+DESIGN.md       guía de diseño para agentes
 brand/
   BRAND_2027.md
   tokens.css
@@ -65,7 +65,7 @@ brand/
 README.md       perfil de GitHub
 ```
 
-Cada sitio copia o importa `brand/`; los cambios se hacen solo aquí.
+Cada sitio se vincula a `brand/` publicado desde este repo; los cambios se hacen solo aquí. Runtime: `https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/`
 
 ## Siguientes pasos en Grok Build
 

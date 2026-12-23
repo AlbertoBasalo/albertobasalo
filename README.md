@@ -98,6 +98,6 @@ Metodología para usar IA durante todo el ciclo de desarrollo sin perder control
 | **[AstroBookings](https://github.com/AlbertoBasaloLabs/astro-bookings)**     | Full-stack boot camp exercise                        |
 | **[dotfiles](https://github.com/AlbertoBasalo/dotfiles)** | VS Code settings, extensions and tool configurations |
 
-Imagen de marca para agentes: https://github.com/AlbertoBasalo/albertobasalo/blob/master/llms.txt
+Imagen de marca para agentes: https://raw.githubusercontent.com/AlbertoBasalo/albertobasalo/master/llms.txt
 
 © Alberto Basalo · [albertobasalo.dev](https://albertobasalo.dev/) · [GitHub](https://github.com/AlbertoBasalo) · [Este repo](https://github.com/AlbertoBasalo/albertobasalo/tree/master)
