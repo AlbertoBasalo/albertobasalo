@@ -42,7 +42,7 @@ Todo supera WCAG AA (≥ 4.5:1) sobre el fondo. Única excepción sobre superfic
 - El parpadeo es solo interactivo: `BlinkCursor` y el `A_` inlined en HTML, vía `tokens.css`. En impresión y `prefers-reduced-motion` el `_` queda visible y quieto.
 - `A` en tinta neutra por defecto. `A` azul solo en avatares sociales.
 - Un solo símbolo para albertobasalo.dev, aicode.academy, aiddbot.com, GitHub, Marp, X y LinkedIn; cambia solo el texto de al lado.
-- Archivos: `a-mark-dark.svg`, `a-mark-light.svg`, `a-mark-avatar-dark.svg`, `favicon.svg` (cambia solo con `prefers-color-scheme`). El favicon usa el mismo path, más grande y más cerca de la esquina superior izquierda, con el `_` más grueso. Vectores puros, sin dependencia de fuentes.
+- Archivos: `a-mark-dark.svg`, `a-mark-light.svg`, `a-mark-avatar-dark.svg`, `favicon.svg` (cambia solo con `prefers-color-scheme`). El favicon usa el mismo path, más grande y centrado, con el `_` más grueso. Vectores puros, sin dependencia de fuentes.
 - Iconos de UI, slides y gráficos: **Lucide** (lucide.dev), trazo 2 px, `currentColor`.
 
 ## CSS: de Pico a Blades

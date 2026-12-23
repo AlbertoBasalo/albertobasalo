@@ -36,7 +36,7 @@ Reglas de uso:
 - [brand/assets/a-mark-light.svg](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/a-mark-light.svg): símbolo `A_` estático para tema claro. El rectángulo del cursor lleva `class="ab-cursor"`.
 - [brand/assets/a-mark-dark.svg](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/a-mark-dark.svg): símbolo `A_` estático para tema oscuro. El rectángulo del cursor lleva `class="ab-cursor"`.
 - [brand/assets/a-mark-avatar-dark.svg](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/a-mark-avatar-dark.svg): avatar social estático; `A` azul solo en este uso.
-- [brand/assets/favicon.svg](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/favicon.svg): favicon estático que cambia con `prefers-color-scheme`. El `A_` va más grande y el `_` más grueso para leerse a 16 px.
+- [brand/assets/favicon.svg](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/favicon.svg): favicon estático que cambia con `prefers-color-scheme`. El `A_` va más grande, centrado, y el `_` más grueso para leerse a 16 px.
 - [brand/marp/ab.css](https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/marp/ab.css): tema Marp `ab`. Slides claras por defecto; `<!-- class: invert -->` activa la paleta oscura. Usa las fuentes de `brand/fonts/`.
 
 ## Profile
