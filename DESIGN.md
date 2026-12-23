@@ -145,7 +145,7 @@ Símbolo `A_`:
 - `A` en tinta neutra por defecto. `A` azul solo en avatares sociales (`brand/assets/a-mark-avatar-dark.svg`).
 - Un solo símbolo para todos los destinos; cambia solo el texto de al lado.
 - Tema: `brand/assets/a-mark-dark.svg` en oscuro, `brand/assets/a-mark-light.svg` en claro.
-- Favicon: `brand/assets/favicon.svg` (cambia solo con `prefers-color-scheme`).
+- Favicon: `brand/assets/favicon.svg` (cambia solo con `prefers-color-scheme`). El mismo path de `A_`, escalado y desplazado hacia arriba a la izquierda, con el `_` más grueso para que se lea a 16 px.
 - En HTML estático o con `<img>`, usa `<picture>` y `prefers-color-scheme`. El `_` no parpadea.
 - En la web interactiva, inlina el SVG para que `.ab-cursor` parpadee a 1.6 s. No recolorees el SVG a mano.
 
