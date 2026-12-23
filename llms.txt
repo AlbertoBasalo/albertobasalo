@@ -20,7 +20,7 @@ Reglas de uso:
 - Vincula a las URLs de runtime de este repo. No reescribas tokens, paleta ni logo en cada sitio. GitHub raw sirve el CSS como `text/plain`; para `<link rel="stylesheet">` usa la URL de runtime.
 - Si `DESIGN.md` y `brand/tokens.css` discrepan, gana `tokens.css`. Avisa y no inventes un tercer valor.
 - Tipografía: Audiowide, Inter y Fira Code en `brand/fonts/`. Carga `brand/fonts/fonts.css` o `brand/tokens.css`. No uses Google Fonts, Roboto ni Anonymous Pro.
-- CTA outline, sin fondo azul. Los SVG oficiales de `A_` son estáticos (PDF, Marp, GitHub, redes). El `_` parpadea solo en la web interactiva; respeta `prefers-reduced-motion`.
+- CTA outline, sin fondo azul. En hover el tinte es suave y el texto pasa a `--ab-text`. Los SVG oficiales de `A_` son estáticos (PDF, Marp, GitHub, redes). El `_` parpadea solo en la web interactiva; respeta `prefers-reduced-motion`.
 - El perfil de GitHub aplica el símbolo `A_` y los badges; no vuelques ahí la documentación interna.
 - El propio `README.md` de este repo usa rutas relativas, porque vive junto a `brand/`.
 

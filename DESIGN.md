@@ -130,7 +130,7 @@ Estados hover, focus-visible, active, disabled y loading deben verse. El foco us
 Implementa con HTML semántico y Blades CSS (`@sveti/blades` 3.1.4). Carga `brand/tokens.css` justo después de Blades. Los nombres `--pico-*` de ese archivo coinciden con Blades 3.1.4.
 
 - **CTA y `role="button"`:** outline. Fondo transparente, borde y texto `--ab-primary`, tipografía Audiowide 400, radio 10 px. Sin relleno azul.
-- **Hover:** tinte suave `--ab-primary-hover-fill`, sin relleno sólido.
+- **Hover:** tinte suave `--ab-primary-hover-fill`, texto `--ab-text`, borde `--ab-primary`, sin relleno sólido.
 - **Toggle de tema:** también sin fondo de superficie; clase `.ab-theme-toggle`.
 - **Enlaces:** `--ab-primary`.
 - **Tarjetas:** `--ab-surface`, borde `--ab-border`, radio 16 px.

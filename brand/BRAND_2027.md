@@ -12,7 +12,7 @@ Decisiones cerradas. Este repo es la fuente única: el resto de sitios se vincul
 
 - Las `.woff2` viven en `fonts/` y se declaran en `fonts/fonts.css`. Los sitios las cargan desde las URLs de GitHub de este repo.
 - Eliminar `Roboto` y `Anonymous Pro`. Audiowide nunca en párrafos. h1 un poco más grande.
-- CTA y `role="button"`: outline, sin fondo azul relleno. Hover: tinte suave del primario.
+- CTA y `role="button"`: outline, sin fondo azul relleno. Hover: tinte suave del primario y texto `--ab-text`.
 
 ## Paleta · Atlántico Eléctrico
 

@@ -161,10 +161,11 @@ a[role="button"]:hover,
 button:active,
 [type="submit"]:active,
 [type="button"]:active,
-[role="button"]:active {
+[role="button"]:active,
+:is(button, [type="submit"], [type="button"], [type="reset"], [role="button"]).outline:is(:hover, :active) {
   background: var(--ab-primary-hover-fill);
   background-color: var(--ab-primary-hover-fill);
-  color: var(--ab-primary);
+  color: var(--ab-text);
   border-color: var(--ab-primary);
 }
 
