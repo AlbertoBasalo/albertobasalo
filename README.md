@@ -94,7 +94,7 @@ Metodología para usar IA durante todo el ciclo de desarrollo sin perder control
 | **[AIDDbot](https://github.com/AIDDbot/AIDDbot)**         | AI programming assistant for AI-Driven Development   |
 | **[APIbun](https://github.com/AlbertoBasalo/api_bun)**    | A fast JSON server for devs                          |
 | **[AstroBeat](https://github.com/AlbertoBasalo/astro-beat)**            | Para tocar el piano con ficheros MIDI                |
-| **[AstroBoard](https://github.com/AlbertoBasalo/astro-board)**          | Creación de contenido en video                       |
+| **[AstroBroadcast](https://github.com/AlbertoBasalo/astro-broadcast)** | Creación de contenido en video                       |
 | **[AstroBookings](https://github.com/AlbertoBasaloLabs/astro-bookings)**     | Full-stack boot camp exercise                        |
 | **[dotfiles](https://github.com/AlbertoBasalo/dotfiles)** | VS Code settings, extensions and tool configurations |
 
