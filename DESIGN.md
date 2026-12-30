@@ -9,7 +9,7 @@ Este repositorio es la fuente única de verdad de la identidad visual 2027. Los 
 Fuente: `https://github.com/AlbertoBasalo/albertobasalo`  
 Runtime: `https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/`
 
-La interfaz es sobria: menos es más. Profesional, técnica y legible. Un solo símbolo `A_`, tres familias tipográficas y la paleta Atlántico Eléctrico. El azul marca la acción. El verde marca el resalte. El ámbar avisa. El rojo queda para errores.
+La interfaz es sobria: menos es más. Profesional, técnica y legible. Un solo símbolo `A_`, tres familias tipográficas y la paleta Atlántico Eléctrico. Decora en verde, actúa en azul, resalta algo muy top en amarillo. El rojo queda para errores.
 
 Antes de diseñar o implementar:
 
@@ -44,24 +44,30 @@ Los sitios de producto cargan la marca desde GitHub, a través de jsDelivr. Un c
 
 ## Colors
 
-Paleta **Atlántico Eléctrico**. Azul = acción (botones, enlaces). Verde = resalte. Ámbar = avisos y anuncios, con moderación. Rojo = solo errores.
+Paleta **Atlántico Eléctrico**. Uso de color (decidido 30/12/2026): **decora en verde, actúa en azul, resalta algo muy top en amarillo**. Rojo = solo errores.
 
 Contraste WCAG AA: texto normal ≥ 4.5:1 sobre fondo. Los pares de `brand/BRAND_2027.md` ya están calculados.
 
-| Rol | Token CSS | Claro | Oscuro |
-|---|---|---|---|
-| Fondo | `--ab-bg` | `#F8FAFC` | `#070D19` |
-| Superficie | `--ab-surface` | `#EDF2F7` | `#0F172A` |
-| Texto | `--ab-text` | `#0F172A` | `#E2E8F0` |
-| Texto apagado | `--ab-muted` | `#475569` | `#94A3B8` |
-| Borde | `--ab-border` | `#CBD5E1` | `#1E293B` |
-| Primario | `--ab-primary` | `#2563EB` | `#60A5FA` |
-| Texto sobre primario | `--ab-on-primary` | `#FFFFFF` | `#070D19` |
-| Resalte | `--ab-accent` | `#047E58` | `#34D399` |
-| Aviso | `--ab-warning` | `#B05109` | `#FBBF24` |
-| Error | `--ab-error` | `#DC2626` | `#F87171` |
+| Rol | Token CSS | Claro | Oscuro | Uso |
+|---|---|---|---|---|
+| Fondo | `--ab-bg` | `#F8FAFC` | `#070D19` | Base |
+| Superficie | `--ab-surface` | `#EDF2F7` | `#0F172A` | Tarjetas y bloques |
+| Texto | `--ab-text` | `#0F172A` | `#E2E8F0` | Lectura |
+| Texto apagado | `--ab-muted` | `#475569` | `#94A3B8` | Apoyo |
+| Borde | `--ab-border` | `#CBD5E1` | `#1E293B` | Separación |
+| Primario | `--ab-primary` | `#2563EB` | `#60A5FA` | Solo acción |
+| Texto sobre primario | `--ab-on-primary` | `#FFFFFF` | `#070D19` | Badges / relleno |
+| Resalte | `--ab-accent` | `#047E58` | `#34D399` | Solo decoración |
+| Aviso | `--ab-warning` | `#B05109` | `#FBBF24` | Solo CTA top |
+| Error | `--ab-error` | `#DC2626` | `#F87171` | Solo errores |
 
-- Los CTA son outline: texto y borde `--ab-primary` sobre el fondo. El par `--ab-on-primary` queda para badges y piezas rellenas, no para botones.
+### Regla de uso (30/12/2026)
+
+- **Verde (`--ab-accent`):** decora y destaca. Acentos de sección, bordes superiores de tarjeta, chips de icono, marcadores esmeralda `//`, énfasis, tintes decorativos (hero, blockquote, selección de texto). No uses azul ni ámbar para estas piezas.
+- **Azul (`--ab-primary`):** solo actúa. Enlaces, botones, `role="button"` y cualquier control que pida interacción, con sus hover/focus. Nunca decorativo (ni bordes de tarjeta, ni chips, ni tintes de hero).
+- **Ámbar (`--ab-warning`):** solo resalta algo muy top. Un CTA excepcional o un anuncio muy prominente. Como máximo uno por vista; en duda, no lo uses. No cycles de color ni decoración ordinaria en ámbar.
+- Resumen: decora en verde, actúa en azul, resalta algo muy top en amarillo.
+- Los CTA habituales son outline: texto y borde `--ab-primary` sobre el fondo. El par `--ab-on-primary` queda para badges y piezas rellenas, no para botones.
 - Error claro `#DC2626` sobre superficie `#EDF2F7` solo llega a ≥ 3:1: válido para iconos y bordes. El texto de error va sobre el fondo.
 - En CSS de producto, usa las variables `--ab-*`. No copies hex sueltos si el token existe.
 - Borra el azul de Pico `#0172ad`, el violeta `#8b5cf6` y la paleta anterior (`#3B82F6`, `#22C55E`, `#8B5CF6`).
@@ -137,9 +143,10 @@ Implementa con HTML semántico y Blades CSS (`@sveti/blades` 3.1.4). Carga `bran
 - **Hover:** tinte suave `--ab-primary-hover-fill`, texto `--ab-text`, borde `--ab-primary`, sin relleno sólido.
 - **Toggle de tema:** también sin fondo de superficie; clase `.ab-theme-toggle`.
 - **Enlaces:** `--ab-primary`.
-- **Tarjetas:** `--ab-surface`, borde `--ab-border`, radio 16 px.
-- **Resalte / mark:** verde `--ab-accent` con moderación.
-- **Avisos:** `--ab-warning`.
+- **Tarjetas:** `--ab-surface`, borde `--ab-border`, radio 16 px. Acento superior decorativo en `--ab-accent` (verde).
+- **Icon chips y tintes de hero:** `--ab-accent`.
+- **Resalte / mark / `//`:** verde `--ab-accent`.
+- **CTA top excepcional:** `--ab-warning` (ámbar), como máximo uno; en duda, no.
 - **Errores:** `--ab-error`.
 - **Inputs:** foco con primario; inválido con error; válido con accent.
 
