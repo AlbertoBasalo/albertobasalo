@@ -10,8 +10,8 @@
     <td width="67%" valign="middle">
       <h1>Alberto Basalo</h1>
       <p>
-        <strong>Consultoría y formación para crear software profesional con IA.</strong><br>
-        <em>// AI code quality</em>
+        <strong>Inteligencia aplicada</strong><br>
+        Consultoría y formación para crear software profesional con IA.
       </p>
     </td>
   </tr>

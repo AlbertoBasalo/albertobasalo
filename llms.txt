@@ -8,6 +8,8 @@ Runtime: https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/
 
 Este repo no es una web de producto. `README.md` es el perfil público de GitHub. La documentación de marca vive en los archivos enlazados abajo.
 
+Slogan de marca: **Inteligencia aplicada** (decidido 30/12/2026; sustituye “Learn to code smarter”).
+
 Orden de lectura para un agente:
 
 1. Este archivo, para orientarte.
