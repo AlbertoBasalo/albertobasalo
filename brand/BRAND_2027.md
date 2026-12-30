@@ -20,7 +20,14 @@ Decisiones cerradas. Este repo es la fuente única: el resto de sitios se vincul
 
 ## Paleta · Atlántico Eléctrico
 
-Azul = acción (botones, enlaces). Verde = resalte. Ámbar = avisos y anuncios, con moderación. Rojo = solo errores.
+Uso de color (decidido 30/12/2026): **decora en verde, actúa en azul, resalta algo muy top en amarillo**. Rojo = solo errores.
+
+| Rol | Token | Uso |
+|---|---|---|
+| Primario `--ab-primary` | Azul | Solo acción: enlaces, botones y controles interactivos (hover/focus). Nunca decorativo. |
+| Resalte `--ab-accent` | Verde | Solo decoración: acentos de sección, bordes de tarjeta, chips de icono, `//`, tintes, énfasis. |
+| Aviso `--ab-warning` | Ámbar | Solo un CTA o anuncio excepcional (máximo uno; en duda, no). |
+| Error `--ab-error` | Rojo | Solo errores. |
 
 Contraste WCAG calculado: sobre fondo / sobre superficie.
 
@@ -31,13 +38,14 @@ Contraste WCAG calculado: sobre fondo / sobre superficie.
 | Texto | `--ab-text` | `#E2E8F0` | 15.76:1 / 14.48:1 | `#0F172A` | 17.06:1 / 15.85:1 |
 | Texto apagado | `--ab-muted` | `#94A3B8` | 7.58:1 / 6.96:1 | `#475569` | 7.24:1 / 6.73:1 |
 | Borde | `--ab-border` | `#1E293B` | — | `#CBD5E1` | — |
-| Primario (actuadores, enlaces) | `--ab-primary` | `#60A5FA` | 7.64:1 / 7.02:1 | `#2563EB` | 4.94:1 / 4.59:1 |
-| Resalte | `--ab-accent` | `#34D399` | 10.11:1 / 9.29:1 | `#047E58` | 4.86:1 / 4.51:1 |
-| Aviso / anuncio | `--ab-warning` | `#FBBF24` | 11.64:1 / 10.69:1 | `#B05109` | 4.98:1 / 4.63:1 |
+| Primario (acción) | `--ab-primary` | `#60A5FA` | 7.64:1 / 7.02:1 | `#2563EB` | 4.94:1 / 4.59:1 |
+| Resalte (decoración) | `--ab-accent` | `#34D399` | 10.11:1 / 9.29:1 | `#047E58` | 4.86:1 / 4.51:1 |
+| Aviso (CTA top) | `--ab-warning` | `#FBBF24` | 11.64:1 / 10.69:1 | `#B05109` | 4.98:1 / 4.63:1 |
 | Error | `--ab-error` | `#F87171` | 7.03:1 / 6.45:1 | `#DC2626` | 4.62:1 / 4.29:1 |
 
-Los CTA son outline: texto `--ab-primary` sobre el fondo. `--ab-on-primary` queda para badges. Contraste de botón relleno, si se usa en una pieza plana: oscuro `#070D19` sobre `#60A5FA` = 7.64:1 · claro `#FFFFFF` sobre `#2563EB` = 5.17:1.
+Los CTA habituales son outline: texto `--ab-primary` sobre el fondo. `--ab-on-primary` queda para badges. Contraste de botón relleno, si se usa en una pieza plana: oscuro `#070D19` sobre `#60A5FA` = 7.64:1 · claro `#FFFFFF` sobre `#2563EB` = 5.17:1.
 Todo supera WCAG AA (≥ 4.5:1) sobre el fondo. Única excepción sobre superficie: error claro #DC2626 sobre #EDF2F7 (≥ 3:1, válido para iconos y bordes; en texto de error usar el fondo).
+No cycles de primario/ámbar en bordes o chips: la decoración es verde.
 
 ## Símbolo único: `A_`
 
