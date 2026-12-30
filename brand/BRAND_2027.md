@@ -2,6 +2,10 @@
 
 Decisiones cerradas. Este repo es la fuente única: el resto de sitios se vincula al contenido publicado en GitHub.
 
+## Slogan
+
+**Inteligencia aplicada** (decidido 30/12/2026). Sustituye “Learn to code smarter” y variantes. Español, sin variantes.
+
 ## Tipografía
 
 | Uso | Fuente |
