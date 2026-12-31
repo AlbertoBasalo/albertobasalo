@@ -4,7 +4,7 @@ Guía para agentes. El mapa de entrada del repo es [`llms.txt`](https://raw.gith
 
 ## Overview
 
-Este repositorio es la fuente única de verdad de la identidad visual 2027. Los sitios `albertobasalo.dev`, `aicode.academy` y `aiddbot.com`, las slides de Marp y los gráficos de redes se vinculan al contenido publicado en GitHub. Los cambios de marca se hacen solo en este repo.
+Este repositorio es la fuente única de verdad de la identidad visual 2027. Los sitios `albertobasalo.com`, `aicode.academy` y `aiddbot.com`, las slides de Marp y los gráficos de redes se vinculan al contenido publicado en GitHub. Los cambios de marca se hacen solo en este repo.
 
 Fuente: `https://github.com/AlbertoBasalo/albertobasalo`  
 Runtime: `https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/`

@@ -17,7 +17,7 @@
   </tr>
 </table>
 
-[![Website](https://img.shields.io/badge/Website-albertobasalo.dev-2563EB?style=flat-square&logo=google-chrome&logoColor=white)![LinkedIn](https://img.shields.io/badge/LinkedIn-Contacto-2563EB?style=flat-square&logo=linkedin&logoColor=white)![Twitter](https://img.shields.io/twitter/follow/albertobasalo?style=flat-square&logo=x&logoColor=white&color=047E58)![YouTube](https://img.shields.io/badge/YouTube-@albertobasalo-047E58?style=flat-square&logo=youtube&logoColor=white)](https://albertobasalo.dev/)
+[![Website](https://img.shields.io/badge/Website-albertobasalo.com-2563EB?style=flat-square&logo=google-chrome&logoColor=white)![LinkedIn](https://img.shields.io/badge/LinkedIn-Contacto-2563EB?style=flat-square&logo=linkedin&logoColor=white)![Twitter](https://img.shields.io/twitter/follow/albertobasalo?style=flat-square&logo=x&logoColor=white&color=047E58)![YouTube](https://img.shields.io/badge/YouTube-@albertobasalo-047E58?style=flat-square&logo=youtube&logoColor=white)](https://albertobasalo.com/)
 
 Autor de **[AIDDbot](https://github.com/AIDDbot/AIDDbot)** — tu asistente de programación con IA
 
@@ -100,4 +100,4 @@ Metodología para usar IA durante todo el ciclo de desarrollo sin perder control
 
 Imagen de marca para agentes: https://raw.githubusercontent.com/AlbertoBasalo/albertobasalo/master/llms.txt
 
-© Alberto Basalo · [albertobasalo.dev](https://albertobasalo.dev/) · [GitHub](https://github.com/AlbertoBasalo) · [Este repo](https://github.com/AlbertoBasalo/albertobasalo/tree/master)
+© Alberto Basalo · [albertobasalo.com](https://albertobasalo.com/) · [GitHub](https://github.com/AlbertoBasalo) · [Este repo](https://github.com/AlbertoBasalo/albertobasalo/tree/master)
