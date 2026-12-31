@@ -1,6 +1,6 @@
 # Alberto Basalo · identidad visual 2027
 
-> Fuente única de verdad de la marca de Alberto Basalo. Los sitios albertobasalo.dev, aicode.academy y aiddbot.com, las slides de Marp y los gráficos de redes se vinculan al contenido publicado en este repositorio. Los cambios de identidad se hacen solo aquí.
+> Fuente única de verdad de la marca de Alberto Basalo. Los sitios albertobasalo.com, aicode.academy y aiddbot.com, las slides de Marp y los gráficos de redes se vinculan al contenido publicado en este repositorio. Los cambios de identidad se hacen solo aquí.
 
 Fuente: https://github.com/AlbertoBasalo/albertobasalo
 Docs: https://raw.githubusercontent.com/AlbertoBasalo/albertobasalo/master/
