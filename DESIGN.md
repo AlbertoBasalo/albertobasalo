@@ -172,7 +172,7 @@ Símbolo `A_`:
 - `A` en tinta neutra por defecto (Alberto Basalo). `A` azul = AIDD. `A` monocroma = Alberto Basalo Labs. Ver [Arquitectura de marca](#arquitectura-de-marca).
 - Un solo símbolo para todos los destinos; cambia solo el texto de al lado.
 - Tema: `brand/assets/a-mark-dark.svg` en oscuro, `brand/assets/a-mark-light.svg` en claro.
-- Favicon: `brand/assets/favicon.svg` (cambia solo con `prefers-color-scheme`). El mismo path de `A_`, escalado y centrado, con el `_` más grueso para que se lea a 16 px.
+- Favicon: `brand/assets/favicon.svg` (cambia solo con `prefers-color-scheme`). El mismo path de `A_`, escalado y centrado, con el `_` más grueso para que se lea a 16 px. Los sitios de AIDD usan `brand/assets/favicon-blue.svg`: la misma pieza con la `A` azul.
 - En HTML estático o con `<img>`, usa `<picture>` y `prefers-color-scheme`. El `_` no parpadea.
 - En la web interactiva, inlina el SVG para que `.ab-cursor` parpadee a 1.6 s. No recolorees el SVG a mano.
 

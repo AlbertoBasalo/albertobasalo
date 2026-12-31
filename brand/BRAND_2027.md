@@ -54,7 +54,7 @@ No cycles de primario/ámbar en bordes o chips: la decoración es verde.
 - El parpadeo es solo interactivo: `BlinkCursor` y el `A_` inlined en HTML, vía `tokens.css`. En impresión y `prefers-reduced-motion` el `_` queda visible y quieto.
 - `A` en tinta neutra por defecto (Alberto Basalo). `A` azul = AIDD. `A` monocroma = Alberto Basalo Labs.
 - Un solo símbolo para albertobasalo.com, aicode.academy, aiddbot.com, GitHub, Marp, X y LinkedIn; cambia solo el texto de al lado.
-- Archivos: `a-mark-dark.svg`, `a-mark-light.svg`, `a-mark-avatar-dark.svg`, `favicon.svg` (cambia solo con `prefers-color-scheme`). El favicon usa el mismo path, más grande y centrado, con el `_` más grueso. Vectores puros, sin dependencia de fuentes.
+- Archivos: `a-mark-dark.svg`, `a-mark-light.svg`, `a-mark-avatar-dark.svg`, `favicon.svg` y `favicon-blue.svg`, este para AIDD (los dos cambian solos con `prefers-color-scheme`). El favicon usa el mismo path, más grande y centrado, con el `_` más grueso. Vectores puros, sin dependencia de fuentes.
 - Iconos de UI, slides y gráficos: **Lucide** (lucide.dev), trazo 2 px, `currentColor`.
 
 ## Arquitectura de marca
