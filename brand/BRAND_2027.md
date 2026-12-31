@@ -24,7 +24,7 @@ Uso de color (decidido 30/12/2026): **decora en verde, actúa en azul, resalta a
 
 | Rol | Token | Uso |
 |---|---|---|
-| Primario `--ab-primary` | Azul | Solo acción: enlaces, botones y controles interactivos (hover/focus). Nunca decorativo. |
+| Primario `--ab-primary` | Azul | Acción: enlaces, botones y controles interactivos (hover/focus). En el anagrama, la `A` azul identifica a AIDD. Nunca decorativo. |
 | Resalte `--ab-accent` | Verde | Solo decoración: acentos de sección, bordes de tarjeta, chips de icono, `//`, tintes, énfasis. |
 | Aviso `--ab-warning` | Ámbar | Solo un CTA o anuncio excepcional (máximo uno; en duda, no). |
 | Error `--ab-error` | Rojo | Solo errores. |
@@ -52,10 +52,26 @@ No cycles de primario/ámbar en bordes o chips: la decoración es verde.
 - `A` de Audiowide + cursor de terminal verde con esquinas redondeadas (y de paso, casi una L de ALberto). No redibujar el path.
 - Los archivos oficiales son estáticos: el `_` queda siempre visible. Úsalos en PDF, Marp, GitHub, redes, favicon, impresión y cualquier `<img src="*.svg">`.
 - El parpadeo es solo interactivo: `BlinkCursor` y el `A_` inlined en HTML, vía `tokens.css`. En impresión y `prefers-reduced-motion` el `_` queda visible y quieto.
-- `A` en tinta neutra por defecto. `A` azul solo en avatares sociales.
+- `A` en tinta neutra por defecto (Alberto Basalo). `A` azul = AIDD. `A` monocroma = Alberto Basalo Labs.
 - Un solo símbolo para albertobasalo.com, aicode.academy, aiddbot.com, GitHub, Marp, X y LinkedIn; cambia solo el texto de al lado.
 - Archivos: `a-mark-dark.svg`, `a-mark-light.svg`, `a-mark-avatar-dark.svg`, `favicon.svg` (cambia solo con `prefers-color-scheme`). El favicon usa el mismo path, más grande y centrado, con el `_` más grueso. Vectores puros, sin dependencia de fuentes.
 - Iconos de UI, slides y gráficos: **Lucide** (lucide.dev), trazo 2 px, `currentColor`.
+
+## Arquitectura de marca
+
+Decisión del 31/12/2026. Tres marcas comparten el mismo símbolo `A_`. Archivos en `brand/assets/mark/`:
+
+| Marca | Uso | Símbolo | Oscuro / claro |
+|---|---|---|---|
+| **Alberto Basalo** | Marca personal, consultoría y formación; incluye la academia. | A neutra + cursor verde | [`a-mark-neutral-on-dark.svg`](../brand/assets/mark/a-mark-neutral-on-dark.svg) / [`a-mark-neutral-on-light.svg`](../brand/assets/mark/a-mark-neutral-on-light.svg) |
+| **AIDD** | Metodología: AIDDbook, AIDDbot, AIDDlabs. | A azul + cursor verde | [`a-mark-blue-on-dark.svg`](../brand/assets/mark/a-mark-blue-on-dark.svg) / [`a-mark-blue-on-light.svg`](../brand/assets/mark/a-mark-blue-on-light.svg) |
+| **Alberto Basalo Labs** | Experimentos y proyectos. Discreto, secundario. | A y cursor monocromos | [`a-mark-mono-on-dark.svg`](../brand/assets/mark/a-mark-mono-on-dark.svg) / [`a-mark-mono-on-light.svg`](../brand/assets/mark/a-mark-mono-on-light.svg) |
+
+El cursor `_` es siempre verde: es la firma común de las marcas. La única excepción es la variante monocroma de Labs, que usa un solo color.
+
+Organizaciones de GitHub, como guía: **AlbertoBasaloAcademy** → neutro (marca personal); **AIDDlabs** → azul; **AlbertoBasaloLabs** → monocromo.
+
+Vista del conjunto: [brand-architecture.png](../brand/assets/mark/brand-architecture.png).
 
 ## CSS: de Pico a Blades
 

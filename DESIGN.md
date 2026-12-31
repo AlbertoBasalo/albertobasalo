@@ -64,7 +64,7 @@ Contraste WCAG AA: texto normal ≥ 4.5:1 sobre fondo. Los pares de `brand/BRAND
 ### Regla de uso (30/12/2026)
 
 - **Verde (`--ab-accent`):** decora y destaca. Acentos de sección, bordes superiores de tarjeta, chips de icono, marcadores esmeralda `//`, énfasis, tintes decorativos (hero, blockquote, selección de texto). No uses azul ni ámbar para estas piezas.
-- **Azul (`--ab-primary`):** solo actúa. Enlaces, botones, `role="button"` y cualquier control que pida interacción, con sus hover/focus. Nunca decorativo (ni bordes de tarjeta, ni chips, ni tintes de hero).
+- **Azul (`--ab-primary`):** solo actúa. Enlaces, botones, `role="button"` y cualquier control que pida interacción, con sus hover/focus. Nunca decorativo (ni bordes de tarjeta, ni chips, ni tintes de hero). En el anagrama, la `A` azul identifica a AIDD.
 - **Ámbar (`--ab-warning`):** solo resalta algo muy top. Un CTA excepcional o un anuncio muy prominente. Como máximo uno por vista; en duda, no lo uses. No cycles de color ni decoración ordinaria en ámbar.
 - Resumen: decora en verde, actúa en azul, resalta algo muy top en amarillo.
 - Los CTA habituales son outline: texto y borde `--ab-primary` sobre el fondo. El par `--ab-on-primary` queda para badges y piezas rellenas, no para botones.
@@ -75,6 +75,22 @@ Contraste WCAG AA: texto normal ≥ 4.5:1 sobre fondo. Los pares de `brand/BRAND
 ## Slogan
 
 El slogan de marca es **Inteligencia aplicada** (decidido 30/12/2026). Sustituye “Learn to code smarter” y variantes. Úsalo tal cual, en español, sin variantes.
+
+## Arquitectura de marca
+
+Decisión del 31/12/2026. Tres marcas comparten el mismo símbolo `A_`. Archivos en `brand/assets/mark/`:
+
+| Marca | Uso | Símbolo | Oscuro / claro |
+|---|---|---|---|
+| **Alberto Basalo** | Marca personal, consultoría y formación; incluye la academia. | A neutra + cursor verde | [`a-mark-neutral-on-dark.svg`](brand/assets/mark/a-mark-neutral-on-dark.svg) / [`a-mark-neutral-on-light.svg`](brand/assets/mark/a-mark-neutral-on-light.svg) |
+| **AIDD** | Metodología: AIDDbook, AIDDbot, AIDDlabs. | A azul + cursor verde | [`a-mark-blue-on-dark.svg`](brand/assets/mark/a-mark-blue-on-dark.svg) / [`a-mark-blue-on-light.svg`](brand/assets/mark/a-mark-blue-on-light.svg) |
+| **Alberto Basalo Labs** | Experimentos y proyectos. Discreto, secundario. | A y cursor monocromos | [`a-mark-mono-on-dark.svg`](brand/assets/mark/a-mark-mono-on-dark.svg) / [`a-mark-mono-on-light.svg`](brand/assets/mark/a-mark-mono-on-light.svg) |
+
+El cursor `_` es siempre verde: es la firma común de las marcas. La única excepción es la variante monocroma de Labs, que usa un solo color.
+
+Organizaciones de GitHub, como guía: **AlbertoBasaloAcademy** → neutro (marca personal); **AIDDlabs** → azul; **AlbertoBasaloLabs** → monocromo.
+
+Vista del conjunto: [brand-architecture.png](brand/assets/mark/brand-architecture.png).
 
 ## Typography
 
@@ -153,7 +169,7 @@ Implementa con HTML semántico y Blades CSS (`@sveti/blades` 3.1.4). Carga `bran
 Símbolo `A_`:
 
 - `A` de Audiowide + cursor de terminal verde. Vectores puros, sin dependencia de fuentes. El rectángulo del cursor lleva `class="ab-cursor"`. El archivo oficial no incluye animación.
-- `A` en tinta neutra por defecto. `A` azul solo en avatares sociales (`brand/assets/a-mark-avatar-dark.svg`).
+- `A` en tinta neutra por defecto (Alberto Basalo). `A` azul = AIDD. `A` monocroma = Alberto Basalo Labs. Ver [Arquitectura de marca](#arquitectura-de-marca).
 - Un solo símbolo para todos los destinos; cambia solo el texto de al lado.
 - Tema: `brand/assets/a-mark-dark.svg` en oscuro, `brand/assets/a-mark-light.svg` en claro.
 - Favicon: `brand/assets/favicon.svg` (cambia solo con `prefers-color-scheme`). El mismo path de `A_`, escalado y centrado, con el `_` más grueso para que se lea a 16 px.
@@ -175,7 +191,7 @@ Marp, PDF y piezas estáticas: usa el tema `ab` en `brand/marp/ab.css` y los SVG
 - Don't uses violeta, el azul de Pico `#0172ad` ni la paleta anterior.
 - Don't pongas Audiowide en párrafos, ni Roboto, ni Anonymous Pro.
 - Don't uses botones con fondo azul relleno.
-- Don't redibujes `A_`, ni uses la `A` azul fuera de avatares sociales.
+- Don't redibujes `A_`, ni uses la `A` azul fuera de AIDD.
 - Don't sobrecargues una vista con documentación interna de marca.
 - Don't animes por decoración ni ignores `prefers-reduced-motion`. El parpadeo del `_` es la excepción de marca, y solo en la web interactiva.
 - Don't metas animación en los SVG oficiales ni uses un fotograma a medias del parpadeo en PDF, Marp, redes o impresión.
