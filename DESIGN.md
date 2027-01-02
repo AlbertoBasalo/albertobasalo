@@ -9,7 +9,7 @@ Este repositorio es la fuente única de verdad de la identidad visual 2027. Los 
 Fuente: `https://github.com/AlbertoBasalo/albertobasalo`  
 Runtime: `https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/`
 
-La interfaz es sobria: menos es más. Profesional, técnica y legible. Un solo símbolo `A_`, tres familias tipográficas y la paleta Atlántico Eléctrico. Decora en verde, actúa en azul, resalta algo muy top en amarillo. El rojo queda para errores.
+La interfaz es sobria: menos es más. Profesional, técnica y legible. El logo personal `Ab_`, tres familias tipográficas y la paleta Atlántico Eléctrico. Decora en verde, actúa en azul, resalta algo muy top en amarillo. El rojo queda para errores.
 
 Antes de diseñar o implementar:
 
@@ -25,15 +25,15 @@ Los tokens `--ab-*` de primer nivel son el tema claro por defecto. En tema oscur
 Los sitios de producto cargan la marca desde GitHub, a través de jsDelivr. Un cambio en `master` llega a todos los consumidores. GitHub raw sirve el CSS como `text/plain`; jsDelivr lo sirve como `text/css`.
 
 ```html
-<link rel="icon" href="https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/mark/ab-favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/tokens.css">
 ```
 
 ```html
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/a-mark-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/a-mark-light.svg">
-  <img src="https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/a-mark-light.svg" alt="A_ Alberto Basalo" width="80" height="80">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/mark/ab-mark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/mark/ab-mark-light.svg">
+  <img src="https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/mark/ab-mark-light.svg" alt="Ab_ Alberto Basalo" width="80" height="80">
 </picture>
 ```
 
@@ -78,15 +78,15 @@ El slogan de marca es **Inteligencia aplicada** (decidido 30/12/2026). Sustituye
 
 ## Arquitectura de marca
 
-Decisión del 31/12/2026. Tres marcas comparten el mismo símbolo `A_`. Archivos en `brand/assets/mark/`:
+Decisión del 31/12/2026, revisada el 02/01/2027: la marca personal pasa a `Ab_`; AIDD y Labs mantienen `A_`. Archivos en `brand/assets/mark/`:
 
 | Marca | Uso | Símbolo | Oscuro / claro |
 |---|---|---|---|
-| **Alberto Basalo** | Marca personal, consultoría y formación; incluye la academia. | A neutra + cursor verde | [`a-mark-neutral-on-dark.svg`](brand/assets/mark/a-mark-neutral-on-dark.svg) / [`a-mark-neutral-on-light.svg`](brand/assets/mark/a-mark-neutral-on-light.svg) |
+| **Alberto Basalo** | Marca personal, consultoría y formación; incluye la academia. | `Ab_`: A neutra, b azul y cursor verde | [`ab-mark-on-dark.svg`](brand/assets/mark/ab-mark-on-dark.svg) / [`ab-mark-on-light.svg`](brand/assets/mark/ab-mark-on-light.svg) |
 | **AIDD** | Metodología: AIDDbook, AIDDbot, AIDDlabs. | A azul + cursor verde | [`a-mark-blue-on-dark.svg`](brand/assets/mark/a-mark-blue-on-dark.svg) / [`a-mark-blue-on-light.svg`](brand/assets/mark/a-mark-blue-on-light.svg) |
 | **Alberto Basalo Labs** | Experimentos y proyectos. Discreto, secundario. | A y cursor monocromos | [`a-mark-mono-on-dark.svg`](brand/assets/mark/a-mark-mono-on-dark.svg) / [`a-mark-mono-on-light.svg`](brand/assets/mark/a-mark-mono-on-light.svg) |
 
-El cursor `_` es siempre verde: es la firma común de las marcas. La única excepción es la variante monocroma de Labs, que usa un solo color.
+El cursor `_` es siempre verde: es la firma común de las marcas. Los archivos `a-mark-neutral-*` quedan como marca personal histórica. La única excepción es la variante monocroma de Labs, que usa un solo color.
 
 Organizaciones de GitHub, como guía: **AlbertoBasaloAcademy** → neutro (marca personal); **AIDDlabs** → azul; **AlbertoBasaloLabs** → monocromo.
 
@@ -127,7 +127,7 @@ La jerarquía sale del contraste tonal, no de sombras pesadas. El fondo es `--ab
 
 ## Shapes
 
-Radios de `brand/tokens.css`: 6 px (`--ab-radius-sm`), 10 px (`--ab-radius`), 16 px (`--ab-radius-lg`). El símbolo `A_` usa un rectángulo redondeado; no redibujes el path.
+Radios de `brand/tokens.css`: 6 px (`--ab-radius-sm`), 10 px (`--ab-radius`), 16 px (`--ab-radius-lg`). Los símbolos `Ab_` y `A_` usan un rectángulo redondeado como cursor; no redibujes los trazados.
 
 Iconos de UI, slides y gráficos: **Lucide** (lucide.dev), trazo 2 px, `currentColor`.
 
@@ -135,9 +135,9 @@ Iconos de UI, slides y gráficos: **Lucide** (lucide.dev), trazo 2 px, `currentC
 
 Movimiento corto y funcional. Blades usa `--pico-transition: 0.2s ease-in-out`; mantén ese ritmo. La única animación en bucle permitida es el parpadeo del cursor `_` en la web interactiva, porque es la imagen de marca. Nada más se mueve por decoración. Respeta `prefers-reduced-motion`. Anima `transform` y `opacity`, no propiedades que fuercen layout.
 
-- Los SVG oficiales de `A_` son estáticos. Úsalos tal cual en PDF, Marp, GitHub, redes, favicon, impresión y `<img src="*.svg">`. El `_` queda siempre visible.
+- Los SVG oficiales de `Ab_` y `A_` son estáticos. Úsalos tal cual en PDF, Marp, GitHub, redes, favicon, impresión y `<img src="*.svg">`. El `_` queda siempre visible.
 - El `_` de `BlinkCursor` parpadea como cursor de terminal, en `--ab-accent`, con `.ab-cursor` o `.blink-cursor`.
-- En la web, si el sitio inlina el SVG de `A_`, `tokens.css` anima solo el rectángulo `.ab-cursor`. No metas la animación dentro del archivo SVG.
+- En la web, si el sitio inlina el SVG del logo, `tokens.css` anima solo el rectángulo `.ab-cursor`. No metas la animación dentro del archivo SVG.
 - Con `prefers-reduced-motion: reduce` y en `@media print`, el `_` queda visible y quieto.
 
 Estados hover, focus-visible, active, disabled y loading deben verse. El foco usa `--ab-primary`.
@@ -147,7 +147,7 @@ Estados hover, focus-visible, active, disabled y loading deben verse. El foco us
 - **Tono:** sobrio, preciso y cercano. Sin hipérbole, sin exclamaciones de marketing y sin relleno.
 - **Idioma:** la UI pública de marca y formación va en español. Docs y código van en inglés, como en el perfil de GitHub.
 - **Capitalización:** sentence case en titulares, botones y etiquetas. Los nombres propios de producto se escriben tal cual: AIDDbot, AI Code Academy.
-- **Terminología:** AI-Driven Development, Human in the Loop, Rules Over Tools, Spec Driven Development. El símbolo se escribe `A_`.
+- **Terminología:** AI-Driven Development, Human in the Loop, Rules Over Tools, Spec Driven Development. El logo personal se escribe `Ab_`; el símbolo de AIDD y Labs, `A_`.
 - **Botones:** verbo + resultado (`Ver curso`, `Contactar`), nunca `OK` o `Submit`.
 - **Errores:** di qué falló y el siguiente paso concreto.
 
@@ -166,10 +166,12 @@ Implementa con HTML semántico y Blades CSS (`@sveti/blades` 3.1.4). Carga `bran
 - **Errores:** `--ab-error`.
 - **Inputs:** foco con primario; inválido con error; válido con accent.
 
-Símbolo `A_`:
+Símbolos `Ab_` y `A_`:
+
+- `Ab_` (02/01/2027) es el logo personal, incluida la academia: `A` neutra, `b` azul y cursor verde, en Audiowide pasado a trazados. Oscuro: A `#E2E8F0`, b `#60A5FA`, cursor `#34D399`. Claro: A `#0F172A`, b `#2563EB`, cursor `#047E58`. Archivos `brand/assets/mark/ab-mark-on-dark.svg` y `ab-mark-on-light.svg`; con el cuadrado redondeado de la cabecera, `ab-mark-dark.svg` y `ab-mark-light.svg`. Avatar circular: `ab-avatar-on-dark.svg`. Favicon y avatar pequeño: `ab-favicon.svg`, Ab sobre cuadrado `#070D19` con una barra verde en el borde inferior en lugar del cursor, para que se lea a 16 px. Aplicado por ahora solo en albertobasalo.com.
 
 - `A` de Audiowide + cursor de terminal verde. Vectores puros, sin dependencia de fuentes. El rectángulo del cursor lleva `class="ab-cursor"`. El archivo oficial no incluye animación.
-- `A` en tinta neutra por defecto (Alberto Basalo). `A` azul = AIDD. `A` monocroma = Alberto Basalo Labs. Ver [Arquitectura de marca](#arquitectura-de-marca).
+- `A_` con `A` azul y cursor verde = AIDD. `A_` monocromo = Alberto Basalo Labs. La `A_` neutra es la marca personal histórica. Ver [Arquitectura de marca](#arquitectura-de-marca).
 - Un solo símbolo para todos los destinos; cambia solo el texto de al lado.
 - Tema: `brand/assets/a-mark-dark.svg` en oscuro, `brand/assets/a-mark-light.svg` en claro.
 - Favicon: `brand/assets/favicon.svg` (cambia solo con `prefers-color-scheme`). El mismo path de `A_`, escalado y centrado, con el `_` más grueso para que se lea a 16 px. Los sitios de AIDD usan `brand/assets/favicon-blue.svg`: la misma pieza con la `A` azul.
@@ -191,7 +193,7 @@ Marp, PDF y piezas estáticas: usa el tema `ab` en `brand/marp/ab.css` y los SVG
 - Don't uses violeta, el azul de Pico `#0172ad` ni la paleta anterior.
 - Don't pongas Audiowide en párrafos, ni Roboto, ni Anonymous Pro.
 - Don't uses botones con fondo azul relleno.
-- Don't redibujes `A_`, ni uses la `A` azul fuera de AIDD.
+- Don't redibujes `Ab_` ni `A_`. La `A` azul sola sigue siendo de AIDD; en `Ab_` el azul va en la `b`.
 - Don't sobrecargues una vista con documentación interna de marca.
 - Don't animes por decoración ni ignores `prefers-reduced-motion`. El parpadeo del `_` es la excepción de marca, y solo en la web interactiva.
 - Don't metas animación en los SVG oficiales ni uses un fotograma a medias del parpadeo en PDF, Marp, redes o impresión.

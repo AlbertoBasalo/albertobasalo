@@ -24,7 +24,7 @@ Uso de color (decidido 30/12/2026): **decora en verde, actúa en azul, resalta a
 
 | Rol | Token | Uso |
 |---|---|---|
-| Primario `--ab-primary` | Azul | Acción: enlaces, botones y controles interactivos (hover/focus). En el anagrama, la `A` azul identifica a AIDD. Nunca decorativo. |
+| Primario `--ab-primary` | Azul | Acción: enlaces, botones y controles interactivos (hover/focus). En el anagrama, la `A` azul identifica a AIDD y la `b` azul forma parte del logo personal `Ab_`. |
 | Resalte `--ab-accent` | Verde | Solo decoración: acentos de sección, bordes de tarjeta, chips de icono, `//`, tintes, énfasis. |
 | Aviso `--ab-warning` | Ámbar | Solo un CTA o anuncio excepcional (máximo uno; en duda, no). |
 | Error `--ab-error` | Rojo | Solo errores. |
@@ -47,23 +47,24 @@ Los CTA habituales son outline: texto `--ab-primary` sobre el fondo. `--ab-on-pr
 Todo supera WCAG AA (≥ 4.5:1) sobre el fondo. Única excepción sobre superficie: error claro #DC2626 sobre #EDF2F7 (≥ 3:1, válido para iconos y bordes; en texto de error usar el fondo).
 No cycles de primario/ámbar en bordes o chips: la decoración es verde.
 
-## Símbolo único: `A_`
+## Logo personal `Ab_` y símbolo `A_`
 
 - `A` de Audiowide + cursor de terminal verde con esquinas redondeadas (y de paso, casi una L de ALberto). No redibujar el path.
 - Los archivos oficiales son estáticos: el `_` queda siempre visible. Úsalos en PDF, Marp, GitHub, redes, favicon, impresión y cualquier `<img src="*.svg">`.
-- El parpadeo es solo interactivo: `BlinkCursor` y el `A_` inlined en HTML, vía `tokens.css`. En impresión y `prefers-reduced-motion` el `_` queda visible y quieto.
-- `A` en tinta neutra por defecto (Alberto Basalo). `A` azul = AIDD. `A` monocroma = Alberto Basalo Labs.
-- Un solo símbolo para albertobasalo.com, aicode.academy, aiddbot.com, GitHub, Marp, X y LinkedIn; cambia solo el texto de al lado.
+- El parpadeo es solo interactivo: `BlinkCursor` y el logo inlined en HTML, vía `tokens.css`. En impresión y `prefers-reduced-motion` el `_` queda visible y quieto.
+- Desde el 02/01/2027 el logo personal, incluida la academia, es `Ab_`: `A` neutra, `b` azul y cursor `_` verde. Oscuro: A `#E2E8F0`, b `#60A5FA`, cursor `#34D399`. Claro: A `#0F172A`, b `#2563EB`, cursor `#047E58`. Favicon: Ab sobre cuadrado `#070D19` con barra verde en el borde inferior (`brand/assets/mark/ab-favicon.svg`).
+- `A` azul + cursor verde = AIDD. `A` monocroma = Alberto Basalo Labs. La `A_` neutra queda como marca personal histórica.
+- Por ahora `Ab_` se aplica solo en albertobasalo.com. aiddbot.com, las organizaciones de GitHub y las redes se revisarán más adelante.
 - Archivos: `a-mark-dark.svg`, `a-mark-light.svg`, `a-mark-avatar-dark.svg`, `favicon.svg` y `favicon-blue.svg`, este para AIDD (los dos cambian solos con `prefers-color-scheme`). El favicon usa el mismo path, más grande y centrado, con el `_` más grueso. Vectores puros, sin dependencia de fuentes.
 - Iconos de UI, slides y gráficos: **Lucide** (lucide.dev), trazo 2 px, `currentColor`.
 
 ## Arquitectura de marca
 
-Decisión del 31/12/2026. Tres marcas comparten el mismo símbolo `A_`. Archivos en `brand/assets/mark/`:
+Decisión del 31/12/2026, revisada el 02/01/2027: la marca personal pasa a `Ab_`; AIDD y Labs mantienen `A_`. Archivos en `brand/assets/mark/`:
 
 | Marca | Uso | Símbolo | Oscuro / claro |
 |---|---|---|---|
-| **Alberto Basalo** | Marca personal, consultoría y formación; incluye la academia. | A neutra + cursor verde | [`a-mark-neutral-on-dark.svg`](../brand/assets/mark/a-mark-neutral-on-dark.svg) / [`a-mark-neutral-on-light.svg`](../brand/assets/mark/a-mark-neutral-on-light.svg) |
+| **Alberto Basalo** | Marca personal, consultoría y formación; incluye la academia. | `Ab_`: A neutra, b azul y cursor verde | [`ab-mark-on-dark.svg`](../brand/assets/mark/ab-mark-on-dark.svg) / [`ab-mark-on-light.svg`](../brand/assets/mark/ab-mark-on-light.svg) |
 | **AIDD** | Metodología: AIDDbook, AIDDbot, AIDDlabs. | A azul + cursor verde | [`a-mark-blue-on-dark.svg`](../brand/assets/mark/a-mark-blue-on-dark.svg) / [`a-mark-blue-on-light.svg`](../brand/assets/mark/a-mark-blue-on-light.svg) |
 | **Alberto Basalo Labs** | Experimentos y proyectos. Discreto, secundario. | A y cursor monocromos | [`a-mark-mono-on-dark.svg`](../brand/assets/mark/a-mark-mono-on-dark.svg) / [`a-mark-mono-on-light.svg`](../brand/assets/mark/a-mark-mono-on-light.svg) |
 
