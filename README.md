@@ -2,9 +2,9 @@
   <tr>
     <td width="33%" valign="middle">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="brand/assets/a-mark-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="brand/assets/a-mark-light.svg">
-        <img src="brand/assets/a-mark-light.svg" alt="A_ Alberto Basalo" width="80" height="80">
+        <source media="(prefers-color-scheme: dark)" srcset="brand/assets/mark/ab-mark-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="brand/assets/mark/ab-mark-light.svg">
+        <img src="brand/assets/mark/ab-mark-light.svg" alt="Ab_ Alberto Basalo" width="80" height="80">
       </picture>
     </td>
     <td width="67%" valign="middle">

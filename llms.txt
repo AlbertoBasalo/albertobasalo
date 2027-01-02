@@ -24,7 +24,7 @@ Reglas de uso:
 - Tipografía: Audiowide, Inter y Fira Code en `brand/fonts/`. Carga `brand/fonts/fonts.css` o `brand/tokens.css`. No uses Google Fonts, Roboto ni Anonymous Pro.
 - Color (30/12/2026): decora en verde (`--ab-accent`), actúa en azul (`--ab-primary`: enlaces y botones), resalta algo muy top en amarillo (`--ab-warning`, máximo uno; en duda, no).
 - CTA outline, sin fondo azul. En hover el tinte es suave y el texto pasa a `--ab-text`. Los SVG oficiales de `Ab_` y `A_` son estáticos (PDF, Marp, GitHub, redes). El `_` parpadea solo en la web interactiva; respeta `prefers-reduced-motion`.
-- El perfil de GitHub aplica todavía el símbolo `A_` y los badges (GitHub, más adelante); no vuelques ahí la documentación interna.
+- El perfil de GitHub aplica el logo `Ab_` y los badges; no vuelques ahí la documentación interna.
 - El propio `README.md` de este repo usa rutas relativas, porque vive junto a `brand/`.
 
 ## Design system
